@@ -1,68 +1,68 @@
 [
   {
     "id": 0,
-    "text": "Section: Teaching preferences\n\n# AI Engineering Learning Log\n\n**Last updated:** 28 November 2026\n**Current roadmap:** Revised 16-day AI Engineering foundation sprint (Day 5 added as a practical LLM-integration bridge)  \n**Current status:** Days 1–7 completed. Day 7 practical ML assessment: 8/10 (80%). Next: Day 8 — embeddings and vector search.\n\n> **Latest checkpoint (28 November 2026):** Days 1–7 completed. Day 5 assessment: **10/10**; successful real API call using **Groq**. Day 6 ML Foundations assessment: **10/10 (100%)**. Day 7 practical ML assessment: **8/10 (80%)**. Next: **Day 8 — embeddings and vector search**.\n\n------------------------------------------------------------------------\n\n## 1. Learner profile and goals\n\n### Existing background\n\n-   5 years of software development experience.\n-   Full-stack/backend development experience.\n-   Familiar with Python, SQL, REST APIs, and backend development.\n-   Currently building deeper AI/ML knowledge.\n\n### Learning goal\n\nDevelop genuine AI engineering capability: understand how LLM-powered\nsystems work, implement them independently, evaluate them, and\neventually build and deploy useful AI applications.\n\n### Teaching preferences",
+    "text": "Section: Learning goal\n\n# AI Engineering Learning Log\n\n**Last updated:** 3 December 2026\n**Current roadmap:** Revised 16-day AI Engineering foundation sprint (Day 5 added as a practical LLM-integration bridge)  \n**Current status:** Days 1–10 completed, including the RAG project. Day 11 RAG evaluation quiz: 9/10 (90%); practical evaluation tasks remain pending. Agent and tool-calling lesson covered on 3 December; quiz and implementation remain pending.\n\n> **Latest checkpoint (3 December 2026):** The learner completed the end-to-end RAG Document Assistant and the Day 11 RAG evaluation quiz with **9/10 (90%)**. The next roadmap phase has begun: agent fundamentals and tool calling. The agent lesson has been covered; its quiz and practical implementation are still pending.\n\n------------------------------------------------------------------------\n\n## 1. Learner profile and goals\n\n### Existing background\n\n-   5 years of software development experience.\n-   Full-stack/backend development experience.\n-   Familiar with Python, SQL, REST APIs, and backend development.\n-   Currently building deeper AI/ML knowledge.\n\n### Learning goal",
     "metadata": {
       "source": "AI.md",
-      "section": "Teaching preferences",
+      "section": "Learning goal",
       "chunk_id": 0,
-      "start_char": 1171,
-      "end_char": 2340
+      "start_char": 1117,
+      "end_char": 2232
     }
   },
   {
     "id": 1,
-    "text": "Section: 2. Roadmap\n\n### Teaching preferences\n\n-   Present the complete planned content for a day's lesson in one delivery.\n-   Put the quiz at the end; the learner will take it after reviewing the lesson and asking questions.\n-   Explain underlying mechanics, not just definitions.\n-   Use intuitive analogies and concrete examples.\n-   Provide clean, copyable notes with headings, bullets, and a **Key\n    Takeaways** section.\n-   Include short, runnable Python examples where appropriate.\n-   Include practical exercises and runnable code where appropriate.\n-   Evaluate the learner's own answers, correct misconceptions, and\n    identify weaknesses.\n-   Do not rush or assume mastery from memorised terminology.\n-   Initially learn concepts and implement fundamentals directly; do not\n    depend on plugins or frameworks before understanding what they do.\n\n------------------------------------------------------------------------\n\n## 2. Roadmap\n\nThis began as a 15-day foundation sprint. A practical LLM-application integration day was added after the original LLM fundamentals block, so the current sequence is **16 days**. This is a learning plan, not a guarantee of complete proficiency.",
+    "text": "Section: 2. Roadmap\n\n### Learning goal\n\nDevelop genuine AI engineering capability: understand how LLM-powered\nsystems work, implement them independently, evaluate them, and\neventually build and deploy useful AI applications.\n\n### Teaching preferences\n\n-   Present the complete planned content for a day's lesson in one delivery.\n-   Put the quiz at the end; the learner will take it after reviewing the lesson and asking questions.\n-   Explain underlying mechanics, not just definitions.\n-   Use intuitive analogies and concrete examples.\n-   Provide clean, copyable notes with headings, bullets, and a **Key\n    Takeaways** section.\n-   Include short, runnable Python examples where appropriate.\n-   Include practical exercises and runnable code where appropriate.\n-   Evaluate the learner's own answers, correct misconceptions, and\n    identify weaknesses.\n-   Do not rush or assume mastery from memorised terminology.\n-   Initially learn concepts and implement fundamentals directly; do not\n    depend on plugins or frameworks before understanding what they do.\n\n------------------------------------------------------------------------\n\n## 2. Roadmap",
     "metadata": {
       "source": "AI.md",
       "section": "2. Roadmap",
       "chunk_id": 1,
-      "start_char": 2320,
-      "end_char": 3493
+      "start_char": 2232,
+      "end_char": 3364
     }
   },
   {
     "id": 2,
-    "text": "Section: 2. Roadmap\n\n----------------------------------------------------------------------------\n  Phase                                         Days Topics\n  --------------------- ---------------------------- -------------------------\n  1\\. LLM fundamentals                          1--5 Tokens, embeddings,\n                                                     Transformers, attention,\n                                                     context windows,\n                                                     sampling, LLM APIs,\n                                                     prompt engineering,\n                                                     Hugging Face\n\n2\\. ML foundations                            6--7 Supervised/unsupervised\n                                                     learning, regression,\n                                                     classification, model\n                                                     evaluation, overfitting,\n                                                     feature engineering",
+    "text": "Section: 2. Roadmap\n\n------------------------------------------------------------------------\n\n## 2. Roadmap\n\nThis began as a 15-day foundation sprint. A practical LLM-application integration day was added after the original LLM fundamentals block, so the current sequence is **16 days**. This is a learning plan, not a guarantee of complete proficiency.\n\n----------------------------------------------------------------------------\n  Phase                                         Days Topics\n  --------------------- ---------------------------- -------------------------\n  1\\. LLM fundamentals                          1--5 Tokens, embeddings,\n                                                     Transformers, attention,\n                                                     context windows,\n                                                     sampling, LLM APIs,\n                                                     prompt engineering,\n                                                     Hugging Face",
     "metadata": {
       "source": "AI.md",
       "section": "2. Roadmap",
       "chunk_id": 2,
-      "start_char": 3347,
-      "end_char": 4372
+      "start_char": 3128,
+      "end_char": 4111
     }
   },
   {
     "id": 3,
-    "text": "Section: 2. Roadmap\n\n3\\. Embeddings and                            8--10 Embeddings, vector\n  RAG                                                databases, similarity\n                                                     search, document\n                                                     ingestion, chunking,\n                                                     retrieval, generation\n\n4\\. Agents and                              11--12 Tool/function calling,\n  orchestration                                      agent loops, memory,\n                                                     LangGraph, state,\n                                                     workflows, MCP\n                                                     fundamentals\n\n5\\. Backend and                             13--14 FastAPI, AI backend\n  deployment                                         architecture, async\n                                                     execution, Docker,\n                                                     deployment",
+    "text": "Section: 2. Roadmap\n\n2\\. ML foundations                            6--7 Supervised/unsupervised\n                                                     learning, regression,\n                                                     classification, model\n                                                     evaluation, overfitting,\n                                                     feature engineering\n\n3\\. Embeddings and                            8--10 Embeddings, vector\n  RAG                                                databases, similarity\n                                                     search, document\n                                                     ingestion, chunking,\n                                                     retrieval, generation\n\n4\\. Agents and                              11--12 Tool/function calling,\n  orchestration                                      agent loops, memory,\n                                                     LangGraph, state,\n                                                     workflows, MCP\n                                                     fundamentals",
     "metadata": {
       "source": "AI.md",
       "section": "2. Roadmap",
       "chunk_id": 3,
-      "start_char": 4348,
-      "end_char": 5347
+      "start_char": 4225,
+      "end_char": 5320
     }
   },
   {
     "id": 4,
-    "text": "Section: 3.1 What is an LLM?\n\n6\\. Production AI                           15--16 Evaluation,\n  engineering                                        hallucinations, tracing,\n                                                     monitoring, security,\n                                                     portfolio project\n  ----------------------------------------------------------------------------\n\n### Initial portfolio project ideas\n\n1.  RAG-based document assistant.\n2.  Tool-using AI agent that can call APIs and execute multi-step tasks.\n3.  AI analytics assistant that can query data, analyse results, and\n    explain business insights.\n\n------------------------------------------------------------------------\n\n## 3. Learning progress\n\n### Day 1 --- LLM fundamentals\n\n**Status:** Partially completed. Tokens and embedding foundations\ncovered. Continue with the pending embedding checkpoint before starting\nthe next major topic.\n\n#### 3.1 What is an LLM?",
+    "text": "Section: 3.1 What is an LLM?\n\n5\\. Backend and                             13--14 FastAPI, AI backend\n  deployment                                         architecture, async\n                                                     execution, Docker,\n                                                     deployment\n\n6\\. Production AI                           15--16 Evaluation,\n  engineering                                        hallucinations, tracing,\n                                                     monitoring, security,\n                                                     portfolio project\n  ----------------------------------------------------------------------------\n\n### Initial portfolio project ideas\n\n1.  RAG-based document assistant.\n2.  Tool-using AI agent that can call APIs and execute multi-step tasks.\n3.  AI analytics assistant that can query data, analyse results, and\n    explain business insights.\n\n------------------------------------------------------------------------\n\n## 3. Learning progress\n\n### Day 1 --- LLM fundamentals\n\n**Status:** Partially completed. Tokens and embedding foundations\ncovered. Continue with the pending embedding checkpoint before starting\nthe next major topic.",
     "metadata": {
       "source": "AI.md",
       "section": "3.1 What is an LLM?",
       "chunk_id": 4,
-      "start_char": 5278,
-      "end_char": 6206
+      "start_char": 5410,
+      "end_char": 6593
     }
   },
   {
     "id": 5,
-    "text": "Section: 3.2 Tokens and tokenization\n\n**Status:** Partially completed. Tokens and embedding foundations\ncovered. Continue with the pending embedding checkpoint before starting\nthe next major topic.\n\n#### 3.1 What is an LLM?\n\n-   A Large Language Model is a neural network trained on large amounts\n    of data to learn language patterns.\n-   An autoregressive LLM generates text by predicting one next token at\n    a time.\n-   It calculates a probability distribution over possible next tokens,\n    selects a token, and repeats the process.\n-   A simplified flow is: input text → tokenization → token IDs → model\n    processing → next-token selection → detokenization.\n\n#### 3.2 Tokens and tokenization",
+    "text": "Section: 3.2 Tokens and tokenization\n\n### Day 1 --- LLM fundamentals\n\n**Status:** Partially completed. Tokens and embedding foundations\ncovered. Continue with the pending embedding checkpoint before starting\nthe next major topic.\n\n#### 3.1 What is an LLM?\n\n-   A Large Language Model is a neural network trained on large amounts\n    of data to learn language patterns.\n-   An autoregressive LLM generates text by predicting one next token at\n    a time.\n-   It calculates a probability distribution over possible next tokens,\n    selects a token, and repeats the process.\n-   A simplified flow is: input text → tokenization → token IDs → model\n    processing → next-token selection → detokenization.\n\n#### 3.2 Tokens and tokenization",
     "metadata": {
       "source": "AI.md",
       "section": "3.2 Tokens and tokenization",
       "chunk_id": 5,
-      "start_char": 5756,
-      "end_char": 6419
+      "start_char": 5914,
+      "end_char": 6609
     }
   },
   {
@@ -72,8 +72,8 @@
       "source": "AI.md",
       "section": "3.2 Tokens and tokenization",
       "chunk_id": 6,
-      "start_char": 6598,
-      "end_char": 7472
+      "start_char": 6756,
+      "end_char": 7630
     }
   },
   {
@@ -83,8 +83,8 @@
       "source": "AI.md",
       "section": "3.3 Embeddings",
       "chunk_id": 7,
-      "start_char": 7251,
-      "end_char": 7902
+      "start_char": 7409,
+      "end_char": 8060
     }
   },
   {
@@ -116,8 +116,8 @@
       "source": "AI.md",
       "section": "3.3 Embeddings",
       "chunk_id": 10,
-      "start_char": 9780,
-      "end_char": 10902
+      "start_char": 9938,
+      "end_char": 11060
     }
   },
   {
@@ -127,8 +127,8 @@
       "source": "AI.md",
       "section": "Topic 2 --- Transformer Architecture",
       "chunk_id": 11,
-      "start_char": 10951,
-      "end_char": 12120
+      "start_char": 11109,
+      "end_char": 12278
     }
   },
   {
@@ -138,8 +138,8 @@
       "source": "AI.md",
       "section": "6. Session-end update protocol",
       "chunk_id": 12,
-      "start_char": 12032,
-      "end_char": 13204
+      "start_char": 12190,
+      "end_char": 13362
     }
   },
   {
@@ -149,8 +149,8 @@
       "source": "AI.md",
       "section": "Topics covered",
       "chunk_id": 13,
-      "start_char": 12841,
-      "end_char": 13795
+      "start_char": 12999,
+      "end_char": 13953
     }
   },
   {
@@ -182,8 +182,8 @@
       "source": "AI.md",
       "section": "Areas to reinforce",
       "chunk_id": 16,
-      "start_char": 15612,
-      "end_char": 16604
+      "start_char": 15770,
+      "end_char": 16762
     }
   },
   {
@@ -193,8 +193,8 @@
       "source": "AI.md",
       "section": "Topics covered",
       "chunk_id": 17,
-      "start_char": 16700,
-      "end_char": 17810
+      "start_char": 16858,
+      "end_char": 17968
     }
   },
   {
@@ -226,8 +226,8 @@
       "source": "AI.md",
       "section": "Strengths observed",
       "chunk_id": 20,
-      "start_char": 19020,
-      "end_char": 20014
+      "start_char": 19178,
+      "end_char": 20172
     }
   },
   {
@@ -237,8 +237,8 @@
       "source": "AI.md",
       "section": "Single-head PyTorch code walkthrough",
       "chunk_id": 21,
-      "start_char": 19849,
-      "end_char": 20700
+      "start_char": 20007,
+      "end_char": 20858
     }
   },
   {
@@ -248,8 +248,8 @@
       "source": "AI.md",
       "section": "Causal masking: follow-up explanation and code review",
       "chunk_id": 22,
-      "start_char": 20673,
-      "end_char": 21613
+      "start_char": 20831,
+      "end_char": 21771
     }
   },
   {
@@ -259,8 +259,8 @@
       "source": "AI.md",
       "section": "Follow-up assessment: causal masking and PyTorch",
       "chunk_id": 23,
-      "start_char": 21683,
-      "end_char": 22804
+      "start_char": 21841,
+      "end_char": 22962
     }
   },
   {
@@ -270,8 +270,8 @@
       "source": "AI.md",
       "section": "Additional checkpoint — causal masking and PyTorch dimension handling",
       "chunk_id": 24,
-      "start_char": 22779,
-      "end_char": 23927
+      "start_char": 22937,
+      "end_char": 24085
     }
   },
   {
@@ -281,8 +281,8 @@
       "source": "AI.md",
       "section": "Current next lesson",
       "chunk_id": 25,
-      "start_char": 23754,
-      "end_char": 24727
+      "start_char": 23912,
+      "end_char": 24885
     }
   },
   {
@@ -292,8 +292,8 @@
       "source": "AI.md",
       "section": "7.1 Multi-Head Attention",
       "chunk_id": 26,
-      "start_char": 24480,
-      "end_char": 25229
+      "start_char": 24638,
+      "end_char": 25387
     }
   },
   {
@@ -303,8 +303,8 @@
       "source": "AI.md",
       "section": "7.1 Multi-Head Attention",
       "chunk_id": 27,
-      "start_char": 25229,
-      "end_char": 26043
+      "start_char": 25387,
+      "end_char": 26201
     }
   },
   {
@@ -314,8 +314,8 @@
       "source": "AI.md",
       "section": "7.2 Context window",
       "chunk_id": 28,
-      "start_char": 25791,
-      "end_char": 26351
+      "start_char": 25949,
+      "end_char": 26509
     }
   },
   {
@@ -325,8 +325,8 @@
       "source": "AI.md",
       "section": "7.3 KV Cache",
       "chunk_id": 29,
-      "start_char": 26573,
-      "end_char": 27378
+      "start_char": 26731,
+      "end_char": 27536
     }
   },
   {
@@ -336,8 +336,8 @@
       "source": "AI.md",
       "section": "7.4 Sampling: temperature, Top-K and Top-P",
       "chunk_id": 30,
-      "start_char": 27372,
-      "end_char": 28188
+      "start_char": 27530,
+      "end_char": 28346
     }
   },
   {
@@ -347,8 +347,8 @@
       "source": "AI.md",
       "section": "Day 3 assessment",
       "chunk_id": 31,
-      "start_char": 28309,
-      "end_char": 29293
+      "start_char": 28467,
+      "end_char": 29451
     }
   },
   {
@@ -358,8 +358,8 @@
       "source": "AI.md",
       "section": "Current strengths",
       "chunk_id": 32,
-      "start_char": 29146,
-      "end_char": 30003
+      "start_char": 29304,
+      "end_char": 30161
     }
   },
   {
@@ -369,8 +369,8 @@
       "source": "AI.md",
       "section": "Next learning steps",
       "chunk_id": 33,
-      "start_char": 30275,
-      "end_char": 31425
+      "start_char": 30433,
+      "end_char": 31583
     }
   },
   {
@@ -380,8 +380,8 @@
       "source": "AI.md",
       "section": "Teaching preference update",
       "chunk_id": 34,
-      "start_char": 31256,
-      "end_char": 32260
+      "start_char": 31414,
+      "end_char": 32418
     }
   },
   {
@@ -391,8 +391,8 @@
       "source": "AI.md",
       "section": "8.1 Topics covered",
       "chunk_id": 35,
-      "start_char": 32452,
-      "end_char": 33646
+      "start_char": 32610,
+      "end_char": 33804
     }
   },
   {
@@ -402,8 +402,8 @@
       "source": "AI.md",
       "section": "8.1 Topics covered",
       "chunk_id": 36,
-      "start_char": 33113,
-      "end_char": 33772
+      "start_char": 33271,
+      "end_char": 33930
     }
   },
   {
@@ -413,8 +413,8 @@
       "source": "AI.md",
       "section": "8.1 Topics covered",
       "chunk_id": 37,
-      "start_char": 34204,
-      "end_char": 35293
+      "start_char": 34362,
+      "end_char": 35451
     }
   },
   {
@@ -424,8 +424,8 @@
       "source": "AI.md",
       "section": "8.1 Topics covered",
       "chunk_id": 38,
-      "start_char": 34707,
-      "end_char": 35208
+      "start_char": 34865,
+      "end_char": 35366
     }
   },
   {
@@ -435,8 +435,8 @@
       "source": "AI.md",
       "section": "8.1 Topics covered",
       "chunk_id": 39,
-      "start_char": 35629,
-      "end_char": 36549
+      "start_char": 35787,
+      "end_char": 36707
     }
   },
   {
@@ -446,8 +446,8 @@
       "source": "AI.md",
       "section": "8.2 Day 4 assessment",
       "chunk_id": 40,
-      "start_char": 36819,
-      "end_char": 38007
+      "start_char": 36977,
+      "end_char": 38165
     }
   },
   {
@@ -457,8 +457,8 @@
       "source": "AI.md",
       "section": "8.3 Strengths demonstrated",
       "chunk_id": 41,
-      "start_char": 37696,
-      "end_char": 38597
+      "start_char": 37854,
+      "end_char": 38755
     }
   },
   {
@@ -468,8 +468,8 @@
       "source": "AI.md",
       "section": "8.4 Practical skills still to verify",
       "chunk_id": 42,
-      "start_char": 38322,
-      "end_char": 38978
+      "start_char": 38480,
+      "end_char": 39136
     }
   },
   {
@@ -479,8 +479,8 @@
       "source": "AI.md",
       "section": "8.6 Teaching preference — confirmed on 26 November 2026",
       "chunk_id": 43,
-      "start_char": 39478,
-      "end_char": 40674
+      "start_char": 39636,
+      "end_char": 40832
     }
   },
   {
@@ -490,8 +490,8 @@
       "source": "AI.md",
       "section": "9. Session update — 26 November 2026 (Day 5)",
       "chunk_id": 44,
-      "start_char": 40144,
-      "end_char": 40972
+      "start_char": 40302,
+      "end_char": 41130
     }
   },
   {
@@ -501,8 +501,8 @@
       "source": "AI.md",
       "section": "9.1 Topics covered",
       "chunk_id": 45,
-      "start_char": 41035,
-      "end_char": 42085
+      "start_char": 41193,
+      "end_char": 42243
     }
   },
   {
@@ -512,8 +512,8 @@
       "source": "AI.md",
       "section": "9.1 Topics covered",
       "chunk_id": 46,
-      "start_char": 41748,
-      "end_char": 42459
+      "start_char": 41906,
+      "end_char": 42617
     }
   },
   {
@@ -523,8 +523,8 @@
       "source": "AI.md",
       "section": "9.1 Topics covered",
       "chunk_id": 47,
-      "start_char": 42807,
-      "end_char": 43864
+      "start_char": 42965,
+      "end_char": 44022
     }
   },
   {
@@ -534,8 +534,8 @@
       "source": "AI.md",
       "section": "9.1 Topics covered",
       "chunk_id": 48,
-      "start_char": 43748,
-      "end_char": 44687
+      "start_char": 43906,
+      "end_char": 44845
     }
   },
   {
@@ -545,8 +545,8 @@
       "source": "AI.md",
       "section": "9.1 Topics covered",
       "chunk_id": 49,
-      "start_char": 44574,
-      "end_char": 45398
+      "start_char": 44732,
+      "end_char": 45556
     }
   },
   {
@@ -556,8 +556,8 @@
       "source": "AI.md",
       "section": "9.2 Day 5 assessment",
       "chunk_id": 50,
-      "start_char": 45610,
-      "end_char": 46644
+      "start_char": 45768,
+      "end_char": 46802
     }
   },
   {
@@ -567,8 +567,8 @@
       "source": "AI.md",
       "section": "9.3 Practical progress and evidence",
       "chunk_id": 51,
-      "start_char": 46565,
-      "end_char": 47544
+      "start_char": 46723,
+      "end_char": 47702
     }
   },
   {
@@ -578,8 +578,8 @@
       "source": "AI.md",
       "section": "9.5 Next learning step",
       "chunk_id": 52,
-      "start_char": 47662,
-      "end_char": 48757
+      "start_char": 47820,
+      "end_char": 48915
     }
   },
   {
@@ -589,8 +589,8 @@
       "source": "AI.md",
       "section": "10.1 Topics covered in the lesson",
       "chunk_id": 53,
-      "start_char": 48761,
-      "end_char": 49886
+      "start_char": 48919,
+      "end_char": 50044
     }
   },
   {
@@ -600,8 +600,8 @@
       "source": "AI.md",
       "section": "10.2 Day 6 assessment",
       "chunk_id": 54,
-      "start_char": 49502,
-      "end_char": 50432
+      "start_char": 49660,
+      "end_char": 50590
     }
   },
   {
@@ -611,8 +611,8 @@
       "source": "AI.md",
       "section": "10.3 Next learning step",
       "chunk_id": 55,
-      "start_char": 50193,
-      "end_char": 50909
+      "start_char": 50351,
+      "end_char": 51067
     }
   },
   {
@@ -622,8 +622,8 @@
       "source": "AI.md",
       "section": "11. Session update — 28 November 2026 (Day 7)",
       "chunk_id": 56,
-      "start_char": 51157,
-      "end_char": 52312
+      "start_char": 51315,
+      "end_char": 52470
     }
   },
   {
@@ -633,8 +633,8 @@
       "source": "AI.md",
       "section": "11.2 Day 7 assessment — second attempt",
       "chunk_id": 57,
-      "start_char": 52294,
-      "end_char": 53434
+      "start_char": 52452,
+      "end_char": 53592
     }
   },
   {
@@ -644,8 +644,8 @@
       "source": "AI.md",
       "section": "11.3 Strengths and reinforcement areas",
       "chunk_id": 58,
-      "start_char": 53185,
-      "end_char": 54118
+      "start_char": 53343,
+      "end_char": 54276
     }
   },
   {
@@ -655,8 +655,8 @@
       "source": "AI.md",
       "section": "11.5 Next learning step",
       "chunk_id": 59,
-      "start_char": 54281,
-      "end_char": 55419
+      "start_char": 54439,
+      "end_char": 55577
     }
   },
   {
@@ -666,8 +666,8 @@
       "source": "AI.md",
       "section": "12.1 Topics covered",
       "chunk_id": 60,
-      "start_char": 54991,
-      "end_char": 55728
+      "start_char": 55149,
+      "end_char": 55886
     }
   },
   {
@@ -677,8 +677,8 @@
       "source": "AI.md",
       "section": "12.2 Day 8 assessment",
       "chunk_id": 61,
-      "start_char": 56154,
-      "end_char": 57315
+      "start_char": 56312,
+      "end_char": 57473
     }
   },
   {
@@ -688,19 +688,162 @@
       "source": "AI.md",
       "section": "12.4 Next learning step",
       "chunk_id": 62,
-      "start_char": 57200,
-      "end_char": 58271
+      "start_char": 57358,
+      "end_char": 58429
     }
   },
   {
     "id": 63,
-    "text": "Section: 12.4 Next learning step\n\n### 12.4 Next learning step\n\n**Day 9 — Document ingestion and chunking.** Learn how to load source documents, extract text, split long content into manageable chunks, and prepare those chunks for embedding and retrieval. Cover chunk size, chunk overlap, metadata, and the trade-offs involved in chunking. This prepares the learner to build a practical RAG pipeline in Day 10.",
+    "text": "Section: 13.2 Day 9 assessment\n\n### 12.4 Next learning step\n\n**Day 9 — Document ingestion and chunking.** Learn how to load source documents, extract text, split long content into manageable chunks, and prepare those chunks for embedding and retrieval. Cover chunk size, chunk overlap, metadata, and the trade-offs involved in chunking. This prepares the learner to build a practical RAG pipeline in Day 10.\n\n---\n\n## 13. Session update — 2 December 2026 (Day 9)\n\n**Day 9 status:** Document ingestion and chunking lesson completed. The learner completed the 10-question assessment and scored **10/10 (100%)**.\n\n### 13.1 Topics covered\n\n- Loading source documents and extracting their text for a retrieval pipeline.\n- Why long documents are split into smaller chunks before embedding.\n- Fixed-size, sentence-based, paragraph-based and structure-aware chunking approaches.\n- Chunk size and overlap, including the trade-off between context preservation, retrieval precision and index size.\n- Preserving useful document structure and heading context.\n- Attaching metadata such as source document, section and chunk identifier to each chunk.\n- Preparing chunks as the input to a sentence/document embedding model.",
     "metadata": {
       "source": "AI.md",
-      "section": "12.4 Next learning step",
+      "section": "13.2 Day 9 assessment",
       "chunk_id": 63,
-      "start_char": 57173,
-      "end_char": 57548
+      "start_char": 58506,
+      "end_char": 59681
+    }
+  },
+  {
+    "id": 64,
+    "text": "Section: 14.1 Topics covered\n\n### 13.2 Day 9 assessment\n\n- Completed all 10 questions.\n- **Score: 10/10 (100%).**\n- Demonstrated conceptual understanding of document ingestion, chunking strategies, chunk size, overlap, metadata and the role of chunking in a RAG pipeline.\n\n### 13.3 Implementation evidence\n\nThe lesson included code examples for document loading and chunking. Independent implementation evidence for the full ingestion/chunking workflow was not separately assessed at the end of the lesson. The later RAG project provides practical evidence of using these concepts in an integrated pipeline.\n\n### 13.4 Next learning step\n\n**Day 10 — Retrieval-Augmented Generation (RAG).** Understand the complete RAG workflow: ingest and chunk a document, embed its chunks, retrieve relevant chunks for a question, and pass the retrieved context to an LLM to generate an answer grounded in the source.\n\n---\n\n## 14. Session update — 2 December 2026 (Day 10)\n\n**Day 10 status:** RAG fundamentals lesson and assessment completed. The learner scored **10/10 (100%)** on the RAG conceptual quiz.\n\n### 14.1 Topics covered",
+    "metadata": {
+      "source": "AI.md",
+      "section": "14.1 Topics covered",
+      "chunk_id": 64,
+      "start_char": 59593,
+      "end_char": 60678
+    }
+  },
+  {
+    "id": 65,
+    "text": "Section: 14.3 Next step\n\n**Day 10 status:** RAG fundamentals lesson and assessment completed. The learner scored **10/10 (100%)** on the RAG conceptual quiz.\n\n### 14.1 Topics covered\n\n- The purpose of Retrieval-Augmented Generation and why an LLM may need external, document-specific context.\n- The RAG indexing process: document ingestion, chunking, embedding and storing chunk vectors.\n- The RAG query process: embedding the user question, similarity search, retrieving the top-K chunks and constructing a context prompt.\n- Using retrieved document excerpts as context for LLM answer generation.\n- The distinction between retrieval and generation: retrieval selects relevant source text; generation uses that text to formulate an answer.\n- A basic implementation using Sentence Transformers, NumPy cosine similarity and the Groq API.\n\n### 14.2 Day 10 assessment\n\n- Completed all 10 questions.\n- **Score: 10/10 (100%).**\n- Demonstrated conceptual understanding of the indexing and query stages, embeddings, similarity retrieval, top-K selection and grounded generation.\n\n### 14.3 Next step",
+    "metadata": {
+      "source": "AI.md",
+      "section": "14.3 Next step",
+      "chunk_id": 65,
+      "start_char": 60501,
+      "end_char": 61566
+    }
+  },
+  {
+    "id": 66,
+    "text": "Section: 15.1 Project architecture and tools\n\n### 14.3 Next step\n\nBuild a practical RAG assistant using a real document rather than relying only on a small illustrative example. Use the learner's AI Engineering learning log as the document corpus so that retrieval can be tested against meaningful personal learning material.\n\n---\n\n## 15. Practical project update — RAG Document Assistant (Milestone 1)\n\n**Status: Completed by the learner.** The learner confirmed completing the provided end-to-end RAG project using the AI Engineering learning log as its source document.\n\n### 15.1 Project architecture and tools",
+    "metadata": {
+      "source": "AI.md",
+      "section": "15.1 Project architecture and tools",
+      "chunk_id": 66,
+      "start_char": 61050,
+      "end_char": 61617
+    }
+  },
+  {
+    "id": 67,
+    "text": "Section: 15.2 Files and responsibilities\n\n### 15.1 Project architecture and tools\n\n- **Document corpus:** `AI_Engineering_Learning_Log(7).md`.\n- **Language:** Python.\n- **Document ingestion:** load the Markdown source document.\n- **Chunking:** paragraph-aware chunk creation with chunk metadata.\n- **Embedding model:** Sentence Transformers `all-MiniLM-L6-v2`.\n- **Vector representation:** NumPy arrays persisted in an `.npy` file.\n- **Chunk storage:** JSON file containing chunk text and metadata.\n- **Retrieval:** cosine-similarity search using normalized embeddings and NumPy dot products.\n- **Generation:** Groq chat completion using retrieved chunks as context.\n- **Interface:** command-line question mode and interactive terminal loop.\n\n### 15.2 Files and responsibilities",
+    "metadata": {
+      "source": "AI.md",
+      "section": "15.2 Files and responsibilities",
+      "chunk_id": 67,
+      "start_char": 61747,
+      "end_char": 62483
+    }
+  },
+  {
+    "id": 68,
+    "text": "Section: 15.4 Completion evidence and limitations\n\n### 15.2 Files and responsibilities\n\n- `ingestion.py` — loads the Markdown document.\n- `chunking.py` — splits the document into chunks and attaches metadata.\n- `embeddings.py` — loads the embedding model and creates vectors.\n- `retrieval.py` — saves/loads the local index and retrieves the most similar chunks.\n- `generation.py` — sends the question and retrieved context to Groq.\n- `main.py` — connects the pipeline and provides the command-line interface.\n- `storage/chunks.json` — stores chunk text and metadata.\n- `storage/embeddings.npy` — stores the numerical embedding matrix.\n\n### 15.3 Concepts reinforced through implementation\n\n- The relationship between document chunks and their embedding vectors.\n- Why chunk text/metadata and numerical vectors are persisted separately.\n- How a query embedding is compared with document embeddings.\n- How the retrieved chunk indexes are used to recover the corresponding text.\n- How retrieved context is included in the LLM prompt to support document-grounded answers.\n- Why the embedding index can be reused across questions rather than rebuilding it every time.\n\n### 15.4 Completion evidence and limitations",
+    "metadata": {
+      "source": "AI.md",
+      "section": "15.4 Completion evidence and limitations",
+      "chunk_id": 68,
+      "start_char": 62868,
+      "end_char": 64024
+    }
+  },
+  {
+    "id": 69,
+    "text": "Section: 15.5 Next milestone — Day 11: RAG evaluation and retrieval improvement\n\n### 15.4 Completion evidence and limitations\n\nThe learner explicitly confirmed completing the supplied project. This records completion of the integrated Milestone 1 implementation. Retrieval quality has not yet been systematically evaluated across a test set, and the project has not yet been benchmarked for retrieval accuracy or answer faithfulness. Project completion should therefore not be treated as proof that the RAG system is production-ready.\n\n### 15.5 Next milestone — Day 11: RAG evaluation and retrieval improvement\n\n1. Inspect retrieved chunks and verify whether they contain evidence relevant to each question.\n2. Understand similarity scores and why they are not probabilities or guarantees of correctness.\n3. Experiment with chunk size and overlap and compare the retrieved results.\n4. Test different top-K values and understand the context-quality versus context-length trade-off.\n5. Identify retrieval failures, including cases where the correct answer exists in the document but is not retrieved.\n6. Build a small evaluation set of questions with expected source sections/chunks and assess retrieval quality separately from answer quality.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "15.5 Next milestone — Day 11: RAG evaluation and retrieval improvement",
+      "chunk_id": 69,
+      "start_char": 63984,
+      "end_char": 65144
+    }
+  },
+  {
+    "id": 70,
+    "text": "Section: 16.1 Topics assessed\n\n**Progress-tracking note:** Days 9 and 10 conceptual assessments are complete at 10/10 each. The learner has also completed the first integrated RAG project. Day 11 should focus on evaluating and improving retrieval rather than adding unrelated features or moving immediately to a larger framework.\n\n---\n\n## 16. Session update — 3 December 2026 (Day 11: RAG evaluation)\n\n**Day 11 status:** Conceptual lesson and 10-question assessment completed. The learner scored **9/10 (90%)**. The practical retrieval-evaluation exercises have not yet been completed.\n\n### 16.1 Topics assessed",
+    "metadata": {
+      "source": "AI.md",
+      "section": "16.1 Topics assessed",
+      "chunk_id": 70,
+      "start_char": 64566,
+      "end_char": 65146
+    }
+  },
+  {
+    "id": 71,
+    "text": "Section: 16.2 Day 11 assessment\n\n### 16.1 Topics assessed\n\n- Investigating retrieval quality when the retrieved context does not contain the answer.\n- Calculating Precision@K and Recall@K.\n- Understanding the trade-off when increasing Top-K.\n- Chunk-size and overlap trade-offs, including why chunking choices should be evaluated experimentally.\n- Creating a retrieval evaluation dataset with questions and expected relevant source material.\n- Understanding that retrieval precision can be high while recall is low.\n- Rebuilding embeddings and the vector index when the underlying chunks change.\n- Inspecting rankings and experimenting with chunking and Top-K when relevant information is missing from the retrieved results.\n\n### 16.2 Day 11 assessment",
+    "metadata": {
+      "source": "AI.md",
+      "section": "16.2 Day 11 assessment",
+      "chunk_id": 71,
+      "start_char": 65261,
+      "end_char": 65980
+    }
+  },
+  {
+    "id": 72,
+    "text": "Section: 16.3 Practical work still pending\n\n### 16.2 Day 11 assessment\n\n- Completed all 10 questions.\n- **Score: 9/10 (90%).**\n- Correctly answered 9 questions covering retrieval quality, Precision@5, Recall@K, Top-K trade-offs, chunking, evaluation datasets, precision versus recall, index regeneration and retrieval troubleshooting.\n- Incorrect Q4: the learner answered that a cosine similarity score of 0.90 means the chunk has a 90% probability of being correct. Correct interpretation: cosine similarity is a vector-similarity score used to compare/rank embeddings; it is not a calibrated probability that the retrieved chunk is correct.\n\n### 16.3 Practical work still pending\n\nThe following tasks have not yet been completed or verified and must remain open:",
+    "metadata": {
+      "source": "AI.md",
+      "section": "16.3 Practical work still pending",
+      "chunk_id": 72,
+      "start_char": 65955,
+      "end_char": 66675
+    }
+  },
+  {
+    "id": 73,
+    "text": "Section: 17.1 Topics covered\n\n### 16.3 Practical work still pending\n\nThe following tasks have not yet been completed or verified and must remain open:\n\n1. Inspect actual retrieved chunks and their similarity scores in the existing RAG project.\n2. Compare retrieval results with Top-K values of 1, 3 and 5.\n3. Identify questions for which the answer exists in the source document but is absent from the top-K results.\n4. Experiment with chunk size and overlap, regenerate embeddings/indexes, and compare retrieval behaviour.\n5. Create a small evaluation set with expected relevant source chunks/topics and assess retrieval quality separately from generated-answer quality.\n\n### 16.4 Next step\n\nContinue with the existing RAG project when practical evaluation is revisited. Do not mark the Day 11 practical work complete based on the quiz score alone. The learning sequence has now moved into the roadmap's Agents and Orchestration phase.\n\n---\n\n## 17. Session update — 3 December 2026 (Agents and tool calling lesson)\n\n**Status:** Full conceptual lesson delivered. The learner has not yet taken the lesson quiz or implemented the tool-using assistant.\n\n### 17.1 Topics covered",
+    "metadata": {
+      "source": "AI.md",
+      "section": "17.1 Topics covered",
+      "chunk_id": 73,
+      "start_char": 66979,
+      "end_char": 68123
+    }
+  },
+  {
+    "id": 74,
+    "text": "Section: 17.2 Proposed practical assistant scope\n\n**Status:** Full conceptual lesson delivered. The learner has not yet taken the lesson quiz or implemented the tool-using assistant.\n\n### 17.1 Topics covered\n\n- The difference between a fixed RAG pipeline and an agent that can choose actions based on the user's request.\n- Tool/function calling: the model requests a tool, the application executes the corresponding function, and the tool result is returned to the model so it can formulate a response.\n- Tool definitions and schemas, including tool names, descriptions and parameter definitions.\n- The application-side tool execution/dispatch loop and why the model does not directly execute application code.\n- The distinction between a predefined workflow and an agent that selects tools/actions dynamically.\n- State versus memory, including conversation context, session state and longer-term external memory.\n- Introductory LangGraph concepts: state, nodes, edges, conditional edges and persistence.\n- Introductory MCP concepts: Host, Client, Server, Tools, Resources and Prompts.\n\n### 17.2 Proposed practical assistant scope",
+    "metadata": {
+      "source": "AI.md",
+      "section": "17.2 Proposed practical assistant scope",
+      "chunk_id": 74,
+      "start_char": 67902,
+      "end_char": 68982
+    }
+  },
+  {
+    "id": 75,
+    "text": "Section: 17.4 Next session\n\n### 17.2 Proposed practical assistant scope\n\nThe next practical project step is to extend the learner's existing Groq-based assistant with a small, understandable set of tools:\n\n- `get_current_date` — return the current date.\n- `calculate` — perform supported arithmetic safely.\n- `search_learning_notes` — search the learner's local learning notes.\n\nThe intended flow is: receive a user message → let the model decide whether a tool is needed → execute the requested application function → send the tool result back to the model → return the final response. Avoid unrelated features; keep the implementation focused on learning tool calling and the agent loop.\n\n### 17.3 Outstanding work\n\n- Agent/tool-calling lesson quiz: **not yet taken**.\n- Practical Groq tool-calling implementation: **not yet started**.\n- Independent explanation of the tool-call loop and implementation: **not yet verified**.\n- LangGraph and MCP were introduced conceptually; hands-on implementation with either is not yet completed.\n\n### 17.4 Next session",
+    "metadata": {
+      "source": "AI.md",
+      "section": "17.4 Next session",
+      "chunk_id": 75,
+      "start_char": 68889,
+      "end_char": 69919
+    }
+  },
+  {
+    "id": 76,
+    "text": "Section: 17.4 Next session\n\n### 17.4 Next session\n\nResume on **4 December 2026**. First, allow the learner to ask any questions about the agent/tool-calling lesson. Give the quiz only when the learner explicitly says they are ready. After the quiz and review, proceed to the small Groq tool-calling assistant implementation. Keep the Day 11 RAG evaluation practical tasks recorded as pending for later project improvement.\n\n---",
+    "metadata": {
+      "source": "AI.md",
+      "section": "17.4 Next session",
+      "chunk_id": 76,
+      "start_char": 68868,
+      "end_char": 69267
     }
   }
 ]
