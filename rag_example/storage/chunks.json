@@ -1,0 +1,706 @@
+[
+  {
+    "id": 0,
+    "text": "Section: Teaching preferences\n\n# AI Engineering Learning Log\n\n**Last updated:** 28 November 2026\n**Current roadmap:** Revised 16-day AI Engineering foundation sprint (Day 5 added as a practical LLM-integration bridge)  \n**Current status:** Days 1–7 completed. Day 7 practical ML assessment: 8/10 (80%). Next: Day 8 — embeddings and vector search.\n\n> **Latest checkpoint (28 November 2026):** Days 1–7 completed. Day 5 assessment: **10/10**; successful real API call using **Groq**. Day 6 ML Foundations assessment: **10/10 (100%)**. Day 7 practical ML assessment: **8/10 (80%)**. Next: **Day 8 — embeddings and vector search**.\n\n------------------------------------------------------------------------\n\n## 1. Learner profile and goals\n\n### Existing background\n\n-   5 years of software development experience.\n-   Full-stack/backend development experience.\n-   Familiar with Python, SQL, REST APIs, and backend development.\n-   Currently building deeper AI/ML knowledge.\n\n### Learning goal\n\nDevelop genuine AI engineering capability: understand how LLM-powered\nsystems work, implement them independently, evaluate them, and\neventually build and deploy useful AI applications.\n\n### Teaching preferences",
+    "metadata": {
+      "source": "AI.md",
+      "section": "Teaching preferences",
+      "chunk_id": 0,
+      "start_char": 1171,
+      "end_char": 2340
+    }
+  },
+  {
+    "id": 1,
+    "text": "Section: 2. Roadmap\n\n### Teaching preferences\n\n-   Present the complete planned content for a day's lesson in one delivery.\n-   Put the quiz at the end; the learner will take it after reviewing the lesson and asking questions.\n-   Explain underlying mechanics, not just definitions.\n-   Use intuitive analogies and concrete examples.\n-   Provide clean, copyable notes with headings, bullets, and a **Key\n    Takeaways** section.\n-   Include short, runnable Python examples where appropriate.\n-   Include practical exercises and runnable code where appropriate.\n-   Evaluate the learner's own answers, correct misconceptions, and\n    identify weaknesses.\n-   Do not rush or assume mastery from memorised terminology.\n-   Initially learn concepts and implement fundamentals directly; do not\n    depend on plugins or frameworks before understanding what they do.\n\n------------------------------------------------------------------------\n\n## 2. Roadmap\n\nThis began as a 15-day foundation sprint. A practical LLM-application integration day was added after the original LLM fundamentals block, so the current sequence is **16 days**. This is a learning plan, not a guarantee of complete proficiency.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "2. Roadmap",
+      "chunk_id": 1,
+      "start_char": 2320,
+      "end_char": 3493
+    }
+  },
+  {
+    "id": 2,
+    "text": "Section: 2. Roadmap\n\n----------------------------------------------------------------------------\n  Phase                                         Days Topics\n  --------------------- ---------------------------- -------------------------\n  1\\. LLM fundamentals                          1--5 Tokens, embeddings,\n                                                     Transformers, attention,\n                                                     context windows,\n                                                     sampling, LLM APIs,\n                                                     prompt engineering,\n                                                     Hugging Face\n\n2\\. ML foundations                            6--7 Supervised/unsupervised\n                                                     learning, regression,\n                                                     classification, model\n                                                     evaluation, overfitting,\n                                                     feature engineering",
+    "metadata": {
+      "source": "AI.md",
+      "section": "2. Roadmap",
+      "chunk_id": 2,
+      "start_char": 3347,
+      "end_char": 4372
+    }
+  },
+  {
+    "id": 3,
+    "text": "Section: 2. Roadmap\n\n3\\. Embeddings and                            8--10 Embeddings, vector\n  RAG                                                databases, similarity\n                                                     search, document\n                                                     ingestion, chunking,\n                                                     retrieval, generation\n\n4\\. Agents and                              11--12 Tool/function calling,\n  orchestration                                      agent loops, memory,\n                                                     LangGraph, state,\n                                                     workflows, MCP\n                                                     fundamentals\n\n5\\. Backend and                             13--14 FastAPI, AI backend\n  deployment                                         architecture, async\n                                                     execution, Docker,\n                                                     deployment",
+    "metadata": {
+      "source": "AI.md",
+      "section": "2. Roadmap",
+      "chunk_id": 3,
+      "start_char": 4348,
+      "end_char": 5347
+    }
+  },
+  {
+    "id": 4,
+    "text": "Section: 3.1 What is an LLM?\n\n6\\. Production AI                           15--16 Evaluation,\n  engineering                                        hallucinations, tracing,\n                                                     monitoring, security,\n                                                     portfolio project\n  ----------------------------------------------------------------------------\n\n### Initial portfolio project ideas\n\n1.  RAG-based document assistant.\n2.  Tool-using AI agent that can call APIs and execute multi-step tasks.\n3.  AI analytics assistant that can query data, analyse results, and\n    explain business insights.\n\n------------------------------------------------------------------------\n\n## 3. Learning progress\n\n### Day 1 --- LLM fundamentals\n\n**Status:** Partially completed. Tokens and embedding foundations\ncovered. Continue with the pending embedding checkpoint before starting\nthe next major topic.\n\n#### 3.1 What is an LLM?",
+    "metadata": {
+      "source": "AI.md",
+      "section": "3.1 What is an LLM?",
+      "chunk_id": 4,
+      "start_char": 5278,
+      "end_char": 6206
+    }
+  },
+  {
+    "id": 5,
+    "text": "Section: 3.2 Tokens and tokenization\n\n**Status:** Partially completed. Tokens and embedding foundations\ncovered. Continue with the pending embedding checkpoint before starting\nthe next major topic.\n\n#### 3.1 What is an LLM?\n\n-   A Large Language Model is a neural network trained on large amounts\n    of data to learn language patterns.\n-   An autoregressive LLM generates text by predicting one next token at\n    a time.\n-   It calculates a probability distribution over possible next tokens,\n    selects a token, and repeats the process.\n-   A simplified flow is: input text → tokenization → token IDs → model\n    processing → next-token selection → detokenization.\n\n#### 3.2 Tokens and tokenization",
+    "metadata": {
+      "source": "AI.md",
+      "section": "3.2 Tokens and tokenization",
+      "chunk_id": 5,
+      "start_char": 5756,
+      "end_char": 6419
+    }
+  },
+  {
+    "id": 6,
+    "text": "Section: 3.2 Tokens and tokenization\n\n#### 3.2 Tokens and tokenization\n\n**Concepts covered:** - A token is a unit of text processed by an LLM. -\nA token may be a complete word, part of a word, punctuation, or another\ncharacter sequence. - A token is not necessarily the same thing as a\nword. - Subword tokenization allows reusable text pieces and helps\nhandle uncommon or unfamiliar words. - Tokenization converts text into\ntoken IDs. - Token IDs are identifiers. Their numerical size or\ndifference does not indicate importance or semantic similarity. -\nDifferent models/tokenizers may split the same text differently.\n\n**Hands-on code covered:** - Install `tiktoken` using\n`pip install tiktoken`. - Load `tiktoken.get_encoding(\"cl100k_base\")`. -\nUse `encoding.encode(text)` to get token IDs. - Use\n`encoding.decode([token_id])` to inspect individual token pieces. -\nCompare token counts for different sentences.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "3.2 Tokens and tokenization",
+      "chunk_id": 6,
+      "start_char": 6598,
+      "end_char": 7472
+    }
+  },
+  {
+    "id": 7,
+    "text": "Section: 3.3 Embeddings\n\n**Assessment observations:** - Learner understood that computers process\nnumerical representations rather than raw English in the same way humans\ndo. - Learner correctly understood that three tokens do not necessarily\nmean three separate words. - Learner correctly understood that token IDs\ndo not encode importance. - Learner reasoned that two different tokens\ncan have a learned relationship even if they appear after the same\npreceding context. - Clarification given: sharing a context alone does\nnot guarantee semantic relatedness; relationships are learned from\npatterns across training.\n\n**Status:** Conceptually understood.\n\n#### 3.3 Embeddings",
+    "metadata": {
+      "source": "AI.md",
+      "section": "3.3 Embeddings",
+      "chunk_id": 7,
+      "start_char": 7251,
+      "end_char": 7902
+    }
+  },
+  {
+    "id": 8,
+    "text": "Section: 3.3 Embeddings\n\n**Concepts covered:** - A token ID identifies a token; an embedding is a\ndense numerical vector representing it. - A vector is an ordered\ncollection of numbers, e.g. `[0.8, 0.9, 0.2]`. - Token IDs cannot be\nused directly to infer semantic similarity because their numerical\nvalues are arbitrary identifiers. - Embedding vectors can capture useful\nsemantic and statistical relationships. - Similarity between vectors can\nbe measured using cosine similarity. - Cosine similarity measures the\nangle/directional similarity between vectors; values closer to 1\nindicate more similar directions, values near 0 indicate approximately\nperpendicular directions, and values closer to -1 indicate opposite\ndirections. - Similarity is not the same as identical meaning or\ninterchangeability. - An LLM typically has a learned embedding\nmatrix/table. A token ID selects the corresponding row/vector. -\nEmbedding parameters are learned and adjusted during training using\ngradient-based optimisation/backpropagation. - At inference, the model\nretrieves the learned embedding vectors; it does not normally learn\nbrand-new token embeddings from scratch for every prompt. - Individual\nembedding dimensions generally do n",
+    "metadata": {
+      "source": "AI.md",
+      "section": "3.3 Embeddings",
+      "chunk_id": 8,
+      "start_char": 0,
+      "end_char": 1200
+    }
+  },
+  {
+    "id": 9,
+    "text": "Section: 3.3 Embeddings\n\n- At inference, the model\nretrieves the learned embedding vectors; it does not normally learn\nbrand-new token embeddings from scratch for every prompt. - Individual\nembedding dimensions generally do not have simple human-readable\nmeanings. Meaning is distributed across dimensions. - Real embedding\nvectors may have hundreds or thousands of dimensions; three-dimensional\nexamples were illustrative only.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "3.3 Embeddings",
+      "chunk_id": 9,
+      "start_char": 1000,
+      "end_char": 1403
+    }
+  },
+  {
+    "id": 10,
+    "text": "Section: 3.3 Embeddings\n\n**Hands-on code covered:** - Install NumPy using `pip install numpy`. -\nCreate illustrative vectors with `np.array`. - Calculate cosine\nsimilarity using\n`np.dot(a, b) / (np.linalg.norm(a) * np.linalg.norm(b))`. - Example\ncompared fictional vectors for King, Queen, and Apple. - These were toy\nvectors for demonstrating the maths, not actual LLM embeddings.\n\n**Assessment observations:** - Learner correctly explained why token IDs\ncannot directly measure semantic similarity. - Learner correctly\nidentified embeddings as numerical vectors. - Learner correctly\ninterpreted high cosine similarity for King/Queen versus lower\nsimilarity for King/Apple. - Learner correctly stated that embedding\nvalues are learned during model training, not manually assigned. -\nImportant correction: embeddings are not simply generated after\ntraining. The embedding matrix is part of the model's parameters,\nlearned during training and looked up during inference. - Important\ncorrection: similar concepts are not guaranteed to be perfectly\nclustered; embeddings encode learned relationships and patterns, not a\nsimple dictionary of meanings.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "3.3 Embeddings",
+      "chunk_id": 10,
+      "start_char": 9780,
+      "end_char": 10902
+    }
+  },
+  {
+    "id": 11,
+    "text": "Section: Topic 2 --- Transformer Architecture\n\n**Qualitative assessment:** Approximately 9/10 for the answers given.\nMain point to reinforce: distinguish *learning/updating embedding\nparameters during training* from *looking up existing embeddings during\ninference*.\n\n------------------------------------------------------------------------\n\n## 4. Pending checkpoint --- answer this first next session\n\nThe learner has not yet answered this final question:\n\n> Imagine an LLM has already been trained. You send it the sentence\n> `I love Python`. Does the model:\n>\n> A. Generate completely new embedding vectors for `I`, `love`, and\n> `Python` from scratch every time?\n>\n> B. Retrieve the learned embedding vectors corresponding to their token\n> IDs from its embedding matrix?\n>\n> C. Look up the English definitions of these three words in a\n> dictionary?\n>\n> Explain why you chose your answer.\n\n**Instruction for next session:** Start by asking the learner to answer\nthis pending question. Evaluate the reasoning and clarify any\nmisconception. Do not begin Transformer Architecture until the learner\nconfirms they are ready.\n\n------------------------------------------------------------------------\n\n## 5. Next lesson",
+    "metadata": {
+      "source": "AI.md",
+      "section": "Topic 2 --- Transformer Architecture",
+      "chunk_id": 11,
+      "start_char": 10951,
+      "end_char": 12120
+    }
+  },
+  {
+    "id": 12,
+    "text": "Section: 6. Session-end update protocol\n\n------------------------------------------------------------------------\n\n## 5. Next lesson\n\n### Topic 2 --- Transformer Architecture\n\nPlanned sections, taught one at a time:\n\n1.  Why Transformers were introduced and what problem they address.\n2.  High-level Transformer architecture and information flow.\n3.  Positional encoding / positional information: how token order is\n    represented.\n4.  Transformer blocks: attention, feed-forward networks, residual\n    connections, and normalisation.\n5.  Decoder-only architecture and how GPT-style models generate text.\n6.  How the architecture produces next-token predictions.\n\n**Practical work:** Build or inspect simplified Transformer components\nusing PyTorch, with explanations of each component. Do not jump straight\ninto a complete complex implementation.\n\nAfter Transformer architecture, the remaining LLM fundamentals pillars\nare: - Self-attention and multi-head attention. - Context windows,\nmemory limits, and KV cache basics. - Temperature, Top-K, Top-P, and\nsampling.\n\n------------------------------------------------------------------------\n\n## 6. Session-end update protocol\n\nAt the end of each learning session:",
+    "metadata": {
+      "source": "AI.md",
+      "section": "6. Session-end update protocol",
+      "chunk_id": 12,
+      "start_char": 12032,
+      "end_char": 13204
+    }
+  },
+  {
+    "id": 13,
+    "text": "Section: Topics covered\n\n------------------------------------------------------------------------\n\n## 6. Session-end update protocol\n\nAt the end of each learning session:\n\n1.  Record concepts actually covered (do not mark planned material as\n    completed).\n2.  Record the learner's answers and qualitative assessment.\n3.  Identify specific misconceptions and weak areas.\n4.  Record any unanswered checkpoint questions.\n5.  Recommend the next smallest learning step.\n6.  Update this Markdown log and give the learner the revised file.\n\nWhen starting a new chat, attach or paste this log and say:\n\n> Continue my AI Engineering learning from this progress log. First\n> address the pending checkpoint. Follow my one-concept-at-a-time\n> teaching preferences. Do not move on until I confirm I understand and\n> have finished taking notes.\n\n---\n\n## 4. Day 2 — Transformer architecture\n\n**Status:** Full conceptual lesson completed; multiple-choice assessment passed.\n\n### Topics covered",
+    "metadata": {
+      "source": "AI.md",
+      "section": "Topics covered",
+      "chunk_id": 13,
+      "start_char": 12841,
+      "end_char": 13795
+    }
+  },
+  {
+    "id": 14,
+    "text": "Section: Topics covered\n\n- Why Transformers became an alternative to recurrent sequence processing: attention-based relationships between token positions and more parallelizable training.\n- End-to-end GPT-style flow: text → tokenization → token IDs → embedding lookup → positional information → Transformer blocks → output projection/logits → next-token probabilities and selection.\n- Token embeddings: token IDs index learned vectors in an embedding matrix; the ID is not multiplied by the vector.\n- Positional information: represents token order. In the original Transformer, positional encodings are added to token embeddings. Modern architectures may use other techniques, including RoPE.\n- Self-attention: input representations are projected into Query, Key, and Value vectors. Queries are compared with Keys; softmax converts scores into attention weights; the weights combine Value vectors.\n- Scaled dot-product attention formula: softmax(QKᵀ / √dₖ)V.\n- Multi-head attention: multiple attention heads operate in parallel; their outputs are concatenated and projected.\n- Causal masking: in GPT-style causal self-attention, future positions are blocked. Masking controls access; attention weights determine how informati",
+    "metadata": {
+      "source": "AI.md",
+      "section": "Topics covered",
+      "chunk_id": 14,
+      "start_char": 0,
+      "end_char": 1200
+    }
+  },
+  {
+    "id": 15,
+    "text": "Section: Topics covered\n\nel; their outputs are concatenated and projected.\n- Causal masking: in GPT-style causal self-attention, future positions are blocked. Masking controls access; attention weights determine how information from accessible positions contributes.\n- Feed-forward network (FFN): further transforms each token position independently after attention has mixed information across positions.\n- Residual connections: provide a direct information path and help gradient flow during training.\n- Layer normalization: helps stabilize activations.\n- Decoder-only GPT-style architecture: uses causal self-attention and autoregressive next-token generation.\n- Training can process input positions in parallel with causal masking; ordinary autoregressive inference generates one token at a time.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "Topics covered",
+      "chunk_id": 15,
+      "start_char": 1000,
+      "end_char": 1775
+    }
+  },
+  {
+    "id": 16,
+    "text": "Section: Areas to reinforce\n\n### Assessment result\n\n- **Transformer Architecture assessment: 10/10** on a 10-question multiple-choice quiz.\n- The quiz covered RNN vs Transformer, embeddings, positional information, Q/K/V, softmax, causal masking, attention vs FFN, residual connections, and autoregressive generation.\n- Interpretation: strong recognition of the concepts. Deeper mastery still needs to be checked through explanation and implementation, not inferred from the multiple-choice score alone.\n\n### Strengths observed in the session\n\n- Correctly distinguished masking from attention: masking controls which positions are accessible; attention determines how accessible information is weighted.\n- Correctly connected residual connections with gradient flow.\n- Correctly explained why positional information is needed and how it combines with token embeddings in the original Transformer.\n- Correctly connected token embeddings as the input representations that Transformer blocks process.\n\n### Areas to reinforce",
+    "metadata": {
+      "source": "AI.md",
+      "section": "Areas to reinforce",
+      "chunk_id": 16,
+      "start_char": 15612,
+      "end_char": 16604
+    }
+  },
+  {
+    "id": 17,
+    "text": "Section: Topics covered\n\n### Areas to reinforce\n\n- Explain Query, Key, and Value in the learner's own words without relying only on the search analogy.\n- Derive the attention calculation step by step and understand the role of scaling and softmax.\n- Distinguish the roles of attention, FFN, residual connections, and normalization within a block.\n- Implement a small self-attention example in Python/PyTorch and explain each tensor operation.\n\n### Next learning step\n\nBegin a hands-on, simplified self-attention implementation. Build it gradually, explaining tensor shapes and each operation. Do not jump directly to a complete Transformer or depend on high-level frameworks that hide the mechanism.\n\n---\n\n## 5. Day 3 — Self-attention fundamentals\n\n**Status:** Self-attention theory completed; the single-head causal self-attention PyTorch example was walked through; causal masking was revisited mathematically and in code. The initial self-attention assessment was 8/10, followed by a focused causal-masking/PyTorch quiz at 9/10. Independent implementation and execution by the learner have not yet been verified.\n\n### Topics covered",
+    "metadata": {
+      "source": "AI.md",
+      "section": "Topics covered",
+      "chunk_id": 17,
+      "start_char": 16700,
+      "end_char": 17810
+    }
+  },
+  {
+    "id": 18,
+    "text": "Section: Topics covered\n\n- Self-attention lets each token position incorporate information from other accessible positions in the same sequence.\n- Query, Key, and Value vectors are generated from the same input representation matrix in self-attention, using separate learned linear projections: Q = XW_Q, K = XW_K, and V = XW_V.\n- Query-Key dot products produce compatibility scores between token positions.\n- Scores are scaled by the square root of the Key dimension before softmax: softmax(QKᵀ / √dₖ)V.\n- Softmax converts each Query's accessible scores into non-negative attention weights that sum to 1.\n- The attention weights multiply the Value matrix to produce updated token representations.\n- Causal masking blocks future positions before softmax in GPT-style causal self-attention. Masking controls access; attention weights determine the contribution of accessible positions.\n- Multi-head attention uses separate learned Q/K/V projections across heads; head outputs are concatenated and projected.\n- Matrix shape example covered: X (4, 8) multiplied by W_Q (8, 4) produces Q (4, 4); Q (5, 4) multiplied by Kᵀ (4, 5) produces score matrix (5, 5).\n- A simplified PyTorch single-head causal attention implementation was",
+    "metadata": {
+      "source": "AI.md",
+      "section": "Topics covered",
+      "chunk_id": 18,
+      "start_char": 0,
+      "end_char": 1200
+    }
+  },
+  {
+    "id": 19,
+    "text": "Section: Topics covered\n\nmple covered: X (4, 8) multiplied by W_Q (8, 4) produces Q (4, 4); Q (5, 4) multiplied by Kᵀ (4, 5) produces score matrix (5, 5).\n- A simplified PyTorch single-head causal attention implementation was reviewed, including linear projections, matrix multiplication, scaling, masking, softmax, and weighted Value aggregation.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "Topics covered",
+      "chunk_id": 19,
+      "start_char": 1000,
+      "end_char": 1322
+    }
+  },
+  {
+    "id": 20,
+    "text": "Section: Strengths observed\n\n### Assessment result\n\n- **Self-Attention assessment: 8/10** on a 10-question quiz.\n- Correct: Q/K/V projection mechanism; Query-Key compatibility scores; Q projection dimensions; attention score dimensions; scaling; softmax properties; weighted Value aggregation; multi-head attention uses distinct learned projections.\n- Incorrect Q8: selected every statement about causal masking, including the claim that masking determines semantic relevance. Correct understanding: causal masking controls which positions are accessible; attention scores/weights determine how accessible information contributes.\n- Incorrect Q9: answered False to the claim that Q, K, and V in self-attention come from the same input sequence representations. Correct answer is True: Q = XW_Q, K = XW_K, V = XW_V. The source sequence is the same, while the learned projection matrices differ. Distinguish this from cross-attention, where Queries come from one sequence and Keys/Values from another.\n\n### Strengths observed",
+    "metadata": {
+      "source": "AI.md",
+      "section": "Strengths observed",
+      "chunk_id": 20,
+      "start_char": 19020,
+      "end_char": 20014
+    }
+  },
+  {
+    "id": 21,
+    "text": "Section: Single-head PyTorch code walkthrough\n\n### Strengths observed\n\n- Strong recognition of the scaled dot-product attention pipeline.\n- Correctly handled the basic matrix dimensions in the quiz.\n- Correctly understood why scaling and softmax are used.\n- Correctly understood the weighted combination of Value vectors.\n- Correctly identified that separate attention heads use separate learned projections.\n\n### Areas to reinforce\n\n- Keep the distinction between causal masking (access control) and attention weights (information contribution) clear.\n- Reinforce that Q, K, and V in self-attention are different learned projections of the same input sequence.\n- Move beyond multiple-choice recognition by explaining each operation and implementing it with tensor shapes visible.\n\n### Single-head PyTorch code walkthrough\n\n**Status:** Code example covered; independent execution not yet confirmed.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "Single-head PyTorch code walkthrough",
+      "chunk_id": 21,
+      "start_char": 19849,
+      "end_char": 20700
+    }
+  },
+  {
+    "id": 22,
+    "text": "Section: Causal masking: follow-up explanation and code review\n\n### Single-head PyTorch code walkthrough\n\n**Status:** Code example covered; independent execution not yet confirmed.\n\n- Reviewed a simplified implementation using `torch`, `torch.nn`, `torch.nn.functional`, and `math`.\n- Input example: four token representations with shape `(4, 8)`.\n- Created separate `nn.Linear(8, 4, bias=False)` projections for Q, K, and V.\n- Generated scaled attention scores with `Q @ K.T / math.sqrt(K.shape[-1])`.\n- Created a Boolean causal mask using `torch.triu(torch.ones(4, 4, dtype=torch.bool), diagonal=1)`.\n- Applied the mask with `scores.masked_fill(mask, float(\"-inf\"))`, then normalized each Query row using `F.softmax(scores, dim=-1)`.\n- Calculated the attention output with `weights @ V`.\n- Reviewed the expected shapes: X `(4, 8)`; Q/K/V `(4, 4)`; scores/weights `(4, 4)`; output `(4, 4)`.\n\n### Causal masking: follow-up explanation and code review\n\n**Status:** Covered mathematically and line by line.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "Causal masking: follow-up explanation and code review",
+      "chunk_id": 22,
+      "start_char": 20673,
+      "end_char": 21613
+    }
+  },
+  {
+    "id": 23,
+    "text": "Section: Follow-up assessment: causal masking and PyTorch\n\n### Causal masking: follow-up explanation and code review\n\n**Status:** Covered mathematically and line by line.\n\n- For causal attention, positions on and below the main diagonal are allowed; positions strictly above the diagonal (future positions) are blocked.\n- `torch.triu(..., diagonal=1)` creates a Boolean mask for positions strictly above the main diagonal.\n- `masked_fill(mask, float(\"-inf\"))` replaces scores wherever the mask is `True`; it does not delete tokens or alter their embeddings.\n- Negative infinity is used because `exp(-inf) = 0`, so the blocked position receives zero softmax weight.\n- Replacing a blocked score with zero is insufficient: `exp(0) = 1`, so it can still receive positive softmax weight.\n- Masking must happen before softmax and before the weighted Value aggregation; masking after `weights @ V` is too late because future information may already have contributed.\n- For a 2D score matrix, `F.softmax(scores, dim=-1)` normalizes across columns, independently for each Query row. The learner missed this point in the follow-up quiz.\n\n### Follow-up assessment: causal masking and PyTorch",
+    "metadata": {
+      "source": "AI.md",
+      "section": "Follow-up assessment: causal masking and PyTorch",
+      "chunk_id": 23,
+      "start_char": 21683,
+      "end_char": 22804
+    }
+  },
+  {
+    "id": 24,
+    "text": "Section: Additional checkpoint — causal masking and PyTorch dimension handling\n\n### Follow-up assessment: causal masking and PyTorch\n\n- **Score: 9/10** on a 10-question single-select quiz.\n- The only incorrect answer was Q7 about `F.softmax(scores, dim=-1)`: the learner selected one softmax over all nine matrix elements. Correct interpretation: `dim=-1` selects the last axis (columns); each row is normalized independently.\n- Correctly answered questions about accessible causal positions, `torch.triu`, negative infinity, why zero is not a sufficient mask, mask placement, `masked_fill`, future tokens remaining in the sequence, weighted Value arithmetic, and why masking after aggregation is too late.\n\n### Updated next learning step\n\nMove to **Multi-Head Attention** rather than repeating the single-head walkthrough. Teach the complete concept first: why multiple heads are used, how each head obtains its own learned Q/K/V projections, how head dimensions are allocated, how outputs are concatenated, and how the final output projection works. Then implement multi-head attention in PyTorch, checking tensor shapes carefully. Briefly revisit `dim=-1` during the implementation so the row-wise Softmax axis is reinforced.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "Additional checkpoint — causal masking and PyTorch dimension handling",
+      "chunk_id": 24,
+      "start_char": 22779,
+      "end_char": 23927
+    }
+  },
+  {
+    "id": 25,
+    "text": "Section: Current next lesson\n\n### Additional checkpoint — causal masking and PyTorch dimension handling\n\n**Status:** Completed; score 9/10.\n\n- Completed a second 10-question MCQ quiz focused on causal masking, `torch.triu`, negative infinity before softmax, `masked_fill`, softmax dimensions, weighted Value aggregation, and masking placement.\n- Correctly answered 9 of 10 questions.\n- Only missed Q7: interpreted `F.softmax(scores, dim=-1)` as applying softmax across all nine matrix elements. Correct interpretation: for a 2D score matrix, `dim=-1` applies softmax along the last axis (columns), independently for each row. Each row corresponds to one Query position and is normalized across its Key positions.\n- Demonstrated understanding that `-inf` yields zero probability after softmax, while replacing a masked score with zero generally does not; the mask blocks future positions without deleting tokens; and masking must happen before softmax and the weighted Value sum.\n\n### Current next lesson",
+    "metadata": {
+      "source": "AI.md",
+      "section": "Current next lesson",
+      "chunk_id": 25,
+      "start_char": 23754,
+      "end_char": 24727
+    }
+  },
+  {
+    "id": 26,
+    "text": "Section: 7.1 Multi-Head Attention\n\n### Current next lesson\n\n**Multi-Head Attention.** Do not repeat the previously covered single-head code walkthrough. Explain the purpose and full data flow of multiple heads, head dimensions, separate learned projections, concatenation, and output projection. Then implement it in PyTorch. Reinforce `F.softmax(..., dim=-1)` by checking that each Query row sums to 1.\n\n---\n\n## 7. Session update — 25 November 2026\n\n**Day 3 status:** Conceptual coverage completed for the topics listed below. The learner completed a 10-question assessment with **9/10**. Independent implementation of multi-head attention and independent explanation of KV cache/sampling have not yet been verified.\n\n### Topics covered in this session\n\n#### 7.1 Multi-Head Attention",
+    "metadata": {
+      "source": "AI.md",
+      "section": "7.1 Multi-Head Attention",
+      "chunk_id": 26,
+      "start_char": 24480,
+      "end_char": 25229
+    }
+  },
+  {
+    "id": 27,
+    "text": "Section: 7.1 Multi-Head Attention\n\n### Topics covered in this session\n\n#### 7.1 Multi-Head Attention\n\n- Multiple attention heads process the same input representations.\n- Each head has its own learned Query, Key, and Value projection weights. Because the projections differ, the resulting Q/K/V representations will generally differ across heads.\n- With an input of shape `(4, 8)` and two heads of dimension `4`, each head's output has shape `(4, 4)`.\n- `torch.cat((output_1, output_2), dim=-1)` concatenates along the feature/column dimension, producing `(4, 8)`. The token/row dimension remains 4.\n- A final output projection, e.g. `nn.Linear(8, 8)`, transforms the concatenated representation and learns how to combine information from the heads.\n- Head dimension example: embedding dimension 8 divided across 2 heads gives 4 dimensions per head.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "7.1 Multi-Head Attention",
+      "chunk_id": 27,
+      "start_char": 25229,
+      "end_char": 26043
+    }
+  },
+  {
+    "id": 28,
+    "text": "Section: 7.2 Context window\n\n**Understanding check observations:**\n- Learner correctly explained that different learned projection weights cause the heads' Q/K/V outputs to generally differ.\n- Learner correctly identified concatenation as joining the feature columns.\n- Learner understood that the output projection combines/transforms the concatenated head outputs.\n- Learner correctly calculated head dimension as `8 / 4 = 2` in a separate example.\n- The conceptual mechanics were covered, but a complete independent implementation has not yet been demonstrated.\n\n#### 7.2 Context window",
+    "metadata": {
+      "source": "AI.md",
+      "section": "7.2 Context window",
+      "chunk_id": 28,
+      "start_char": 25791,
+      "end_char": 26351
+    }
+  },
+  {
+    "id": 29,
+    "text": "Section: 7.3 KV Cache\n\n#### 7.2 Context window\n\n- The context window is the maximum number of tokens the model can process as its current context.\n- The current context may include instructions, conversation history, the latest user message, supplied content, and space reserved for a response depending on the model/system.\n- The context window is not permanent memory and does not automatically include all previous conversations.\n- A new conversation does not automatically receive the full contents of an earlier conversation. Product memory or retrieval may separately provide selected information.\n- Numerical checkpoint: with a hypothetical 10,000-token capacity, 1,000 tokens of instructions, 5,000 tokens of history, and a 2,000-token current message, 2,000 tokens remain. Learner answered correctly.\n\n#### 7.3 KV Cache",
+    "metadata": {
+      "source": "AI.md",
+      "section": "7.3 KV Cache",
+      "chunk_id": 29,
+      "start_char": 26573,
+      "end_char": 27378
+    }
+  },
+  {
+    "id": 30,
+    "text": "Section: 7.4 Sampling: temperature, Top-K and Top-P\n\n#### 7.3 KV Cache\n\n- During autoregressive generation, the model generates one token at a time.\n- Without caching, earlier Key and Value projections could be recalculated repeatedly as the prefix grows.\n- The KV cache stores previously calculated Key and Value representations so they can be reused for subsequent tokens.\n- For a newly generated token, its current Key and Value are calculated and added to the cache.\n- The current token's Query is calculated for its attention operation against the available cached Keys; the corresponding Values are used to produce the attention output.\n- The cache improves inference efficiency but consumes memory. It does not increase the model's configured context-window limit and does not eliminate all attention computation.\n\n#### 7.4 Sampling: temperature, Top-K and Top-P",
+    "metadata": {
+      "source": "AI.md",
+      "section": "7.4 Sampling: temperature, Top-K and Top-P",
+      "chunk_id": 30,
+      "start_char": 27372,
+      "end_char": 28188
+    }
+  },
+  {
+    "id": 31,
+    "text": "Section: Day 3 assessment\n\n#### 7.4 Sampling: temperature, Top-K and Top-P\n\n- The model produces logits for possible next tokens, which are converted into probabilities.\n- Temperature rescales logits before softmax: lower temperature makes the distribution sharper; higher temperature makes it flatter. Temperature does not update model weights.\n- Top-K retains a fixed number of highest-probability candidates and renormalizes their probabilities.\n- Top-P (nucleus sampling) retains the smallest high-probability candidate set whose cumulative probability reaches the chosen threshold. The number of retained candidates can vary.\n- A common conceptual pipeline is logits → temperature → Top-K/Top-P filtering → renormalization → sampling. Exact processing order can vary by implementation.\n- Numerical Top-K example: probabilities Paris 85%, London 7%, Berlin 5%, Rome 3%; with K=2, retain Paris and London. Renormalized probabilities are Paris `85/92 ≈ 92.39%` and London `7/92 ≈ 7.61%`.\n\n### Day 3 assessment",
+    "metadata": {
+      "source": "AI.md",
+      "section": "Day 3 assessment",
+      "chunk_id": 31,
+      "start_char": 28309,
+      "end_char": 29293
+    }
+  },
+  {
+    "id": 32,
+    "text": "Section: Current strengths\n\n### Day 3 assessment\n\n- **Score: 9/10** on a 10-question assessment covering attention shapes, multi-head attention, context windows, KV cache, temperature, Top-K/Top-P, causal masking, and token-capacity arithmetic.\n- Correctly answered the questions on separate head projections, concatenation shape, context-window limitations, KV cache purpose, why the current Query is calculated, temperature vs model weights, Top-K fixed candidate count, causal masking with negative infinity, and remaining context capacity.\n- Incorrect answer: Top-K numerical question. Learner selected the original probabilities (85% and 7%) rather than renormalizing over the retained 92%. Correct result: Paris 92.39%, London 7.61%.\n- Reinforcement needed: after filtering candidates, divide each retained probability by the sum of retained probabilities.\n\n### Current strengths",
+    "metadata": {
+      "source": "AI.md",
+      "section": "Current strengths",
+      "chunk_id": 32,
+      "start_char": 29146,
+      "end_char": 30003
+    }
+  },
+  {
+    "id": 33,
+    "text": "Section: Next learning steps\n\n### Current strengths\n\n- Understands that separate attention heads use independent learned Q/K/V projections even though they receive the same input.\n- Understands concatenation along the last/feature dimension and can reason about the resulting tensor shape.\n- Correctly distinguishes a context window from permanent conversation memory.\n- Understands the purpose of caching prior Key and Value representations during autoregressive generation.\n- Understands the qualitative effects of temperature and the distinction between fixed-count Top-K and cumulative-probability Top-P.\n- Correctly understands that causal masking with negative infinity produces zero attention weight after softmax.\n\n### Areas to reinforce\n\n1. Practise Top-K renormalization with numerical examples.\n2. Explain KV cache generation step-by-step without notes, including what is cached and what is calculated for the current token.\n3. Independently implement multi-head attention in PyTorch, inspecting tensor shapes and explaining each operation.\n4. Reinforce softmax dimensions (`dim=-1`) and verify that each Query row's attention weights sum to 1.\n\n### Next learning steps",
+    "metadata": {
+      "source": "AI.md",
+      "section": "Next learning steps",
+      "chunk_id": 33,
+      "start_char": 30275,
+      "end_char": 31425
+    }
+  },
+  {
+    "id": 34,
+    "text": "Section: Teaching preference update\n\n### Next learning steps\n\n1. Start with a short numerical warm-up on Top-K renormalization.\n2. Build a small multi-head attention implementation independently, then review it line by line. Do not assume the concept is mastered just because the walkthrough was understood.\n3. Once the Day 3 mechanics are secure, proceed to Day 4 of the original roadmap: LLM APIs, prompt engineering, and Hugging Face basics.\n4. Keep the longer-term roadmap unchanged: ML foundations, embeddings/RAG, agents/orchestration, backend/deployment, and production AI engineering.\n\n### Teaching preference update\n\n- The learner requested that, for a day's lesson, the complete planned content can be presented together rather than stopping after every small concept.\n- The learner will ask questions where needed and will explicitly say when ready for the quiz.\n- Do not start a quiz before the learner asks for it.\n- Continue to use simple explanations, practical examples, tensor shapes, and honest assessment of understanding.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "Teaching preference update",
+      "chunk_id": 34,
+      "start_char": 31256,
+      "end_char": 32260
+    }
+  },
+  {
+    "id": 35,
+    "text": "Section: 8.1 Topics covered\n\n**This 25 November update supersedes the earlier “Current next lesson: Multi-Head Attention” instruction in the historical Day 3 section. Multi-Head Attention has now been covered conceptually; implementation and reinforcement remain pending.**\n\n---\n\n## 8. Session update — 26 November 2026\n\n**Day 4 status:** Completed the full lesson on LLM APIs, prompt engineering, Python integration concepts, and Hugging Face basics. The learner completed the 10-question end-of-day quiz with **10/10 (100%)**.\n\n### 8.1 Topics covered\n\n#### LLM APIs and request/response flow\n- An LLM API allows an application to communicate with a hosted model through a defined request/response interface.\n- In a hosted API setup, the application prepares and sends a request; the provider handles authentication, model serving and inference; the application receives and processes the response.\n- The application does not directly execute the provider's Transformer computations when using a hosted API.\n- A typical request can specify a model, messages, temperature and output limits. Exact fields and schemas vary by provider.\n- A typical response may contain generated assistant content and token-usage information.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "8.1 Topics covered",
+      "chunk_id": 35,
+      "start_char": 32452,
+      "end_char": 33646
+    }
+  },
+  {
+    "id": 36,
+    "text": "Section: 8.1 Topics covered\n\n#### Message roles and conversation history\n- Common chat roles include `system`, `developer`, `user` and `assistant`, although supported roles and their hierarchy vary by API.\n- The system message provides high-level behavioural instructions; developer messages provide application-level instructions; user messages contain user input; assistant messages represent model responses.\n- A basic request does not necessarily retain earlier conversation messages. The application commonly needs to include relevant conversation history in subsequent requests.\n- Conversation history consumes tokens and therefore affects context-window usage and potentially cost.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "8.1 Topics covered",
+      "chunk_id": 36,
+      "start_char": 33113,
+      "end_char": 33772
+    }
+  },
+  {
+    "id": 37,
+    "text": "Section: 8.1 Topics covered\n\n#### Python API integration\n- Reviewed how a Python application can send an HTTP POST request using `requests`, headers, a JSON payload and a timeout.\n- Reviewed extracting generated content from an illustrative OpenAI-compatible response structure.\n- The example requires a real provider endpoint, model name and API key; provider-specific request and response schemas may differ.\n- Covered common HTTP outcomes: 400 (invalid request), 401 (authentication), 403 (permission), 404 (resource/endpoint not found), 429 (rate limit), 500 (server error), and request timeouts.\n- Reviewed basic exception handling for timeouts, HTTP errors and other request exceptions.\n- Production integrations also need appropriate retry policies, rate-limit handling, logging and monitoring.\n\n#### Streaming and non-streaming\n- Non-streaming generally returns the completed response after generation finishes.\n- Streaming delivers response content incrementally as it becomes available.\n- Streaming can improve perceived responsiveness in chat applications; Server-Sent Events (SSE) are one common mechanism.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "8.1 Topics covered",
+      "chunk_id": 37,
+      "start_char": 34204,
+      "end_char": 35293
+    }
+  },
+  {
+    "id": 38,
+    "text": "Section: 8.1 Topics covered\n\n#### LLM parameters\n- Temperature rescales logits before softmax: lower values generally produce a sharper distribution and more predictable output; higher values generally produce a flatter distribution and more variation.\n- Temperature does not update model weights.\n- Top-P, output-token limits and stop sequences were reviewed as additional generation controls.\n- Parameter ranges and support vary across models and providers; suggested temperature values are starting points, not universal rules.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "8.1 Topics covered",
+      "chunk_id": 38,
+      "start_char": 34707,
+      "end_char": 35208
+    }
+  },
+  {
+    "id": 39,
+    "text": "Section: 8.1 Topics covered\n\n#### Prompt engineering\n- Prompt engineering means designing instructions and context to guide model output toward a required task.\n- A useful prompt can specify role, task, context, output requirements and constraints.\n- Zero-shot prompting asks the model to perform a task without examples in the prompt.\n- Few-shot prompting supplies examples in the prompt context; it does not update the model's learned weights.\n- Structured output can make model responses easier for downstream applications to consume. JSON output should be validated in application code; provider-supported structured-output or schema features can improve reliability.\n- Prompt injection was introduced as an attempt to manipulate model instructions through untrusted input.\n- A system prompt is not a security boundary. Permissions, access control, sensitive operations and tool execution must be enforced by application code and infrastructure.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "8.1 Topics covered",
+      "chunk_id": 39,
+      "start_char": 35629,
+      "end_char": 36549
+    }
+  },
+  {
+    "id": 40,
+    "text": "Section: 8.2 Day 4 assessment\n\n#### Hugging Face and local inference\n- Hugging Face was introduced as an ecosystem for models, datasets, libraries and hosted demonstrations/services.\n- The Model Hub provides a way to discover and obtain pretrained models.\n- The Transformers library provides interfaces for working with many pretrained models.\n- Reviewed the distinction between a hosted model API and loading a model locally.\n- A small `distilgpt2` text-generation example using `transformers.pipeline` was demonstrated as a local experimentation example, not a production model recommendation.\n- Local inference requires suitable hardware/resources and model loading; hosted inference delegates serving to a provider.\n\n#### AI engineering considerations\n- Key operational concerns include latency, token usage/cost, rate limits, reliability and security.\n- LLM functionality fits into a broader backend application alongside authentication, authorization, business logic, validation, persistence, error handling and monitoring.\n- Core engineering principle: an LLM is one component in a software system; reliable AI engineering requires controlling and validating how that component is used.\n\n### 8.2 Day 4 assessment",
+    "metadata": {
+      "source": "AI.md",
+      "section": "8.2 Day 4 assessment",
+      "chunk_id": 40,
+      "start_char": 36819,
+      "end_char": 38007
+    }
+  },
+  {
+    "id": 41,
+    "text": "Section: 8.3 Strengths demonstrated\n\n### 8.2 Day 4 assessment\n\n- **Score: 10/10 (100%)** on the 10-question end-of-day quiz.\n- Correctly answered all questions covering:\n  1. Where hosted LLM inference executes.\n  2. Why conversation history may be unavailable if omitted from a request.\n  3. The assistant message role.\n  4. Production integration practices: credential handling, output validation, latency and token monitoring.\n  5. Few-shot prompting versus model-weight updates.\n  6. Structured JSON output and schema validation.\n  7. Streaming responses.\n  8. Prompt injection and the limits of system prompts as a security boundary.\n  9. Local inference using a Hugging Face Transformers pipeline.\n  10. HTTP 429 rate limiting.\n- The result indicates strong performance on the lesson's conceptual recognition questions. It does not yet verify independent implementation of an LLM-powered application.\n\n### 8.3 Strengths demonstrated",
+    "metadata": {
+      "source": "AI.md",
+      "section": "8.3 Strengths demonstrated",
+      "chunk_id": 41,
+      "start_char": 37696,
+      "end_char": 38597
+    }
+  },
+  {
+    "id": 42,
+    "text": "Section: 8.4 Practical skills still to verify\n\n### 8.3 Strengths demonstrated\n\n- Correctly distinguished hosted inference from application-side HTTP communication.\n- Understood that conversation context must be supplied when the API does not manage it automatically.\n- Recognised the importance of structured outputs and validating model responses before using them downstream.\n- Correctly distinguished few-shot prompting from fine-tuning/training.\n- Understood why prompts alone cannot enforce security permissions.\n- Correctly distinguished hosted inference from local model execution.\n- Recognised rate limiting and practical production monitoring concerns.\n\n### 8.4 Practical skills still to verify",
+    "metadata": {
+      "source": "AI.md",
+      "section": "8.4 Practical skills still to verify",
+      "chunk_id": 42,
+      "start_char": 38322,
+      "end_char": 38978
+    }
+  },
+  {
+    "id": 43,
+    "text": "Section: 8.6 Teaching preference — confirmed on 26 November 2026\n\n### 8.4 Practical skills still to verify\n\nThe lesson included illustrative code and architecture, but the following have not yet been independently demonstrated:\n1. Make a real LLM API call from Python using a provider's current SDK or HTTP API.\n2. Securely load an API key from environment variables or a secrets manager.\n3. Maintain and send conversation history across multiple requests.\n4. Handle provider errors and timeouts in a working program.\n5. Consume a streaming response.\n6. Parse and validate structured output against a schema.\n7. Run a Hugging Face model locally and inspect its output.\n\n### 8.5 Next learning step\n\n**Day 5 — Build a small LLM-powered Python application.**\n\nSuggested progression:\n1. Set up a Python project and configuration safely.\n2. Make a real API request and inspect the response.\n3. Add conversation history.\n4. Create reusable prompt templates.\n5. Request structured output and validate it.\n6. Add error handling and basic logging.\n7. Test the application with several inputs and edge cases.\n\nContinue to distinguish conceptual understanding from hands-on skills. Do not mark the practical items complete until the learner has implemented and tested them.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "8.6 Teaching preference — confirmed on 26 November 2026",
+      "chunk_id": 43,
+      "start_char": 39478,
+      "end_char": 40674
+    }
+  },
+  {
+    "id": 44,
+    "text": "Section: 9. Session update — 26 November 2026 (Day 5)\n\nContinue to distinguish conceptual understanding from hands-on skills. Do not mark the practical items complete until the learner has implemented and tested them.\n\n### 8.6 Teaching preference — confirmed on 26 November 2026\n\n- Present the complete planned content for the day's lesson in one delivery.\n- The learner will ask questions while reviewing the material.\n- Put the quiz at the end of the day's content; the learner will take it after reviewing the lesson.\n- Use simple explanations, practical examples and runnable code where appropriate.\n- Evaluate quiz answers honestly and use practical implementation to verify skills beyond multiple-choice recognition.\n\nThis preference supersedes the earlier one-concept-at-a-time instruction in the original learner profile.\n\n---\n\n## 9. Session update — 26 November 2026 (Day 5)",
+    "metadata": {
+      "source": "AI.md",
+      "section": "9. Session update — 26 November 2026 (Day 5)",
+      "chunk_id": 44,
+      "start_char": 40144,
+      "end_char": 40972
+    }
+  },
+  {
+    "id": 45,
+    "text": "Section: 9.1 Topics covered\n\nThis preference supersedes the earlier one-concept-at-a-time instruction in the original learner profile.\n\n---\n\n## 9. Session update — 26 November 2026 (Day 5)\n\n**Day 5 status:** Completed the full lesson on building an LLM-powered Python application. The learner completed the 10-question end-of-day assessment with **10/10 (100%)** and confirmed that they made a real API call using **Groq**, not OpenAI. This is an important practical milestone: the learner moved beyond illustrative API examples and successfully connected Python to a hosted LLM provider.\n\n### 9.1 Topics covered\n\n#### Python application architecture and project structure\n- An LLM-powered application is more than the model: Python application code manages input, conversation state, prompt construction, provider communication, response processing, validation and output.\n- Reviewed a modular project layout separating application entry point, configuration, LLM client, prompts and schemas.\n- Discussed why separating responsibilities improves maintainability and testability.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "9.1 Topics covered",
+      "chunk_id": 45,
+      "start_char": 41035,
+      "end_char": 42085
+    }
+  },
+  {
+    "id": 46,
+    "text": "Section: 9.1 Topics covered\n\n#### Configuration and API-key security\n- Reviewed environment variables and loading local configuration from a `.env` file with `python-dotenv`.\n- Distinguished `os.environ[\"NAME\"]` (raises `KeyError` when missing) from `os.getenv(\"NAME\")` (returns `None` when missing).\n- Reviewed startup validation for required configuration and excluding `.env`, virtual environments and generated files through `.gitignore`.\n- The learner had previously encountered `KeyError: 'LLM_API_KEY'`; this was used to explain missing environment configuration.\n- Provider-specific configuration must use the matching credential name. For the Groq implementation, the key was configured as `GROQ_API_KEY` rather than `LLM_API_KEY`.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "9.1 Topics covered",
+      "chunk_id": 46,
+      "start_char": 41748,
+      "end_char": 42459
+    }
+  },
+  {
+    "id": 47,
+    "text": "Section: 9.1 Topics covered\n\n#### Real Groq API integration — practical milestone\n- The learner chose **Groq** as the hosted inference provider instead of OpenAI.\n- The working integration used the Groq Python SDK (`pip install groq`) and `python-dotenv`.\n- The implementation pattern used `from groq import Groq`, initialized the client with the Groq API key, called `client.chat.completions.create(...)`, and extracted the generated text from `response.choices[0].message.content`.\n- The model used in the learner's earlier Groq setup was `llama-3.3-70b-versatile`.\n- The learner also configured `max_completion_tokens=150` and reviewed the distinction between limiting generated output tokens and the tokens supplied in the input.\n- Reviewed token-usage fields including `prompt_tokens`, `completion_tokens` and `total_tokens`.\n- **Verified by learner report:** a real Groq API call was made successfully. Do not infer that every feature of the larger CLI assistant (streaming, Pydantic validation, persistence or deployment) has also been implemented unless separately demonstrated.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "9.1 Topics covered",
+      "chunk_id": 47,
+      "start_char": 42807,
+      "end_char": 43864
+    }
+  },
+  {
+    "id": 48,
+    "text": "Section: 9.1 Topics covered\n\n#### HTTP API request/response lifecycle\n- Reviewed endpoint, authentication headers, JSON payload and response processing using a generic OpenAI-compatible HTTP example.\n- Clarified that provider SDKs abstract some of the lower-level HTTP details and that request/response formats and parameter names can differ between providers.\n- A hosted API provider runs model inference; the learner's Python application sends requests and processes returned content.\n\n#### Conversation history\n- A chat completion request is not necessarily stateful by itself. The application commonly sends the relevant ordered message history with each request.\n- Reviewed `system`, `user` and `assistant` messages and how a Python list can preserve the sequence for a basic command-line chat loop.\n- Discussed production concerns: token consumption, context-window limits, history truncation/summarization and persistence in a database keyed by conversation ID.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "9.1 Topics covered",
+      "chunk_id": 48,
+      "start_char": 43748,
+      "end_char": 44687
+    }
+  },
+  {
+    "id": 49,
+    "text": "Section: 9.1 Topics covered\n\n#### Prompt templates\n- Reviewed reusable prompt templates with placeholders populated using Python string formatting.\n- Benefits include consistency, reuse, easier maintenance and centralized prompt changes.\n- User-provided content remains untrusted; a prompt template is not a defence against prompt injection and cannot replace application-level authorization.\n\n#### Structured outputs and validation\n- Distinguished syntactically valid JSON from data that satisfies application requirements.\n- Reviewed `json.loads()` for parsing JSON text into Python objects.\n- Reviewed Pydantic models for schema validation, including `Literal` constraints and numeric bounds with `Field(ge=..., le=...)`.\n- Validation can reject malformed or out-of-range data, but it does not establish that the model's claims are factually correct.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "9.1 Topics covered",
+      "chunk_id": 49,
+      "start_char": 44574,
+      "end_char": 45398
+    }
+  },
+  {
+    "id": 50,
+    "text": "Section: 9.2 Day 5 assessment\n\n#### Reliability, errors, timeouts and logging\n- Reviewed handling request timeouts, unsuccessful HTTP responses and general request/network exceptions.\n- Discussed common HTTP statuses including 401, 403, 429 and 5xx errors.\n- Covered exponential backoff, respecting `Retry-After`, adding jitter and limiting retries; permanent errors such as invalid credentials should not be blindly retried.\n- Introduced Python's `logging` module and operational signals such as latency, token usage, errors, rate limits and validation failures.\n- Avoid logging secrets or unnecessary sensitive conversation content.\n\n#### Streaming\n- Distinguished non-streaming responses (complete response returned after generation) from streaming responses (incremental chunks delivered as generated).\n- Introduced Server-Sent Events (SSE) as one common transport pattern.\n- Reviewed that streamed event data must be parsed according to the provider's format; a generic raw-chunk example is not a complete provider-independent parser.\n\n### 9.2 Day 5 assessment",
+    "metadata": {
+      "source": "AI.md",
+      "section": "9.2 Day 5 assessment",
+      "chunk_id": 50,
+      "start_char": 45610,
+      "end_char": 46644
+    }
+  },
+  {
+    "id": 51,
+    "text": "Section: 9.3 Practical progress and evidence\n\n### 9.2 Day 5 assessment\n\n- **Score: 10/10 (100%)** on the 10-question end-of-day assessment.\n- All 10 answers were correct.\n- The assessment covered hosted inference, conversation history, HTTP status handling, prompt templates, JSON parsing versus schema validation, rate limiting, streaming, timeouts and production AI-engineering responsibilities.\n- As with earlier quizzes, this score demonstrates strong conceptual recognition; practical mastery is assessed separately through working implementation.\n\n### 9.3 Practical progress and evidence\n\n**Confirmed:**\n1. The learner successfully called a hosted LLM through Groq from Python.\n2. The learner used Groq rather than the OpenAI provider shown in the generic lesson examples.\n3. The learner's Groq setup used the Groq SDK, a `GROQ_API_KEY` environment variable, and the `llama-3.3-70b-versatile` model in the earlier implementation.\n4. The learner configured an output-token cap and reviewed provider-reported token usage.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "9.3 Practical progress and evidence",
+      "chunk_id": 51,
+      "start_char": 46565,
+      "end_char": 47544
+    }
+  },
+  {
+    "id": 52,
+    "text": "Section: 9.5 Next learning step\n\n**Not yet independently verified:**\n1. A complete CLI assistant with robust multi-turn history and exit handling.\n2. Persistent conversation storage across application restarts.\n3. Streaming with the Groq SDK and correct chunk parsing.\n4. Structured JSON generation and Pydantic validation in a real model call.\n5. Automated tests, retry policy, production logging/monitoring or deployment.\n6. Hugging Face local inference.\n\nThese are follow-on engineering improvements, not reasons to withhold credit for the successful real API integration.\n\n### 9.4 Day 5 strengths and learning observations\n\n- The learner moved from a generic OpenAI-compatible example to a different provider, Groq, and successfully made a real model call.\n- The learner is beginning to connect LLM concepts with backend implementation choices: SDK, API credentials, model identifier, generation limits and usage metadata.\n- Continue emphasizing that an SDK's convenience methods do not remove the need to understand authentication, request parameters, response structure, errors and token costs.\n\n### 9.5 Next learning step",
+    "metadata": {
+      "source": "AI.md",
+      "section": "9.5 Next learning step",
+      "chunk_id": 52,
+      "start_char": 47662,
+      "end_char": 48757
+    }
+  },
+  {
+    "id": 53,
+    "text": "Section: 10.1 Topics covered in the lesson\n\n### 9.5 Next learning step\n\n**Day 6 — ML Foundations.** Begin with the distinction between supervised and unsupervised learning, then build toward regression, classification, train/test splits, evaluation, overfitting and feature engineering. Keep the practical LLM integration work as an ongoing application project; do not divert the ML Foundations lesson into unrelated sentiment-analysis features.\n\n### 9.6 Teaching and progress-recording notes\n\n- Continue presenting the full planned lesson before the end-of-day quiz.\n- The learner prefers to ask questions while reviewing and to take the quiz at the end when ready.\n- Record actual implementation separately from concepts explained in a lesson. In particular, mark the successful Groq API call as completed, but leave streaming, structured-output integration, persistence and deployment unverified until demonstrated.\n\n---\n\n---\n\n## 10. Session update — 28 November 2026 (Day 6)\n\n**Day 6 status:** Completed. Full ML Foundations lesson covered and the learner scored **10/10 (100%)** on the 10-question multiple-choice assessment.\n\n### 10.1 Topics covered in the lesson",
+    "metadata": {
+      "source": "AI.md",
+      "section": "10.1 Topics covered in the lesson",
+      "chunk_id": 53,
+      "start_char": 48761,
+      "end_char": 49886
+    }
+  },
+  {
+    "id": 54,
+    "text": "Section: 10.2 Day 6 assessment\n\n**Day 6 status:** Completed. Full ML Foundations lesson covered and the learner scored **10/10 (100%)** on the 10-question multiple-choice assessment.\n\n### 10.1 Topics covered in the lesson\n\n- What machine learning is and how it differs from explicitly hand-written rules.\n- Supervised, unsupervised and reinforcement learning at a high level.\n- Regression versus classification.\n- Training and testing data splits and why evaluation must use unseen data.\n- How a model learns patterns by adjusting parameters to reduce a loss function.\n- Linear regression, mean squared error and gradient descent at an introductory level.\n- Model evaluation concepts, including MAE/MSE for regression and accuracy, precision, recall and confusion matrices for classification.\n- Underfitting, overfitting and generalisation.\n- Feature engineering.\n- A first Scikit-learn linear-regression example using house-size data.\n\n### 10.2 Day 6 assessment",
+    "metadata": {
+      "source": "AI.md",
+      "section": "10.2 Day 6 assessment",
+      "chunk_id": 54,
+      "start_char": 49502,
+      "end_char": 50432
+    }
+  },
+  {
+    "id": 55,
+    "text": "Section: 10.3 Next learning step\n\n### 10.2 Day 6 assessment\n\n- Completed a 10-question single-select MCQ assessment.\n- **Score: 10/10 (100%).**\n- All questions were answered correctly.\n- The assessment covered the meaning of model learning, classification, regression, train/test split, supervised learning, MSE, overfitting, underfitting, feature engineering and gradient descent.\n- The score demonstrates strong conceptual recognition across the assessed ML foundations topics; practical implementation remains to be verified.\n\n### 10.3 Next learning step\n\n**Day 7: ML Foundations practical reinforcement.** The 16-day roadmap allocates Days 6–7 to ML foundations but does not prescribe a separate detailed Day 7 syllabus. Recommended next session:",
+    "metadata": {
+      "source": "AI.md",
+      "section": "10.3 Next learning step",
+      "chunk_id": 55,
+      "start_char": 50193,
+      "end_char": 50909
+    }
+  },
+  {
+    "id": 56,
+    "text": "Section: 11. Session update — 28 November 2026 (Day 7)\n\n**Day 7: ML Foundations practical reinforcement.** The 16-day roadmap allocates Days 6–7 to ML foundations but does not prescribe a separate detailed Day 7 syllabus. Recommended next session:\n\n1. Build a complete small supervised-learning workflow with Scikit-learn.\n2. Separate features (`X`) from the target (`y`).\n3. Split data into training and testing sets.\n4. Train a model with `fit()` and generate predictions with `predict()`.\n5. Evaluate predictions using suitable metrics and interpret what the numbers mean.\n6. Compare regression and classification workflows using practical examples.\n7. Check for overfitting and discuss why test data must remain unseen during training.\n\nThis is a proposed practical continuation of the roadmap, not a claim that these Day 7 activities have already been completed.\n\n### 10.4 Progress-recording note\n\nKeep conceptual coverage, quiz performance and independent coding evidence separate. Day 6 conceptual assessment is complete with 10/10; independent implementation of an ML workflow remains to be demonstrated. Do not mark the Day 7 practical workflow complete until it has been implemented and reviewed.\n\n---",
+    "metadata": {
+      "source": "AI.md",
+      "section": "11. Session update — 28 November 2026 (Day 7)",
+      "chunk_id": 56,
+      "start_char": 51157,
+      "end_char": 52312
+    }
+  },
+  {
+    "id": 57,
+    "text": "Section: 11.2 Day 7 assessment — second attempt\n\n---\n\n## 11. Session update — 28 November 2026 (Day 7)\n\n**Day 7 status:** Practical ML workflow lesson completed. The learner completed a second, fresh 10-question assessment and scored **8/10 (80%)**. This is a conceptual assessment result; independent execution of the complete ML workflow in the learner's own Python environment has not yet been confirmed.\n\n### 11.1 Practical workflow topics covered\n\n- End-to-end supervised machine-learning workflow.\n- Separating input features (`X`) from the target (`y`).\n- Splitting records into training and test sets and using `random_state` for reproducible splits.\n- Training with `fit()` and generating predictions with `predict()`.\n- Regression with Linear Regression and evaluating predictions using MAE, MSE and R².\n- Classification with Logistic Regression and evaluating predictions using accuracy, precision, recall and a confusion matrix.\n- Comparing training and test performance to look for possible overfitting.\n- Feature engineering and deriving useful features from existing columns.\n- A small Scikit-learn house-price prediction example.\n\n### 11.2 Day 7 assessment — second attempt",
+    "metadata": {
+      "source": "AI.md",
+      "section": "11.2 Day 7 assessment — second attempt",
+      "chunk_id": 57,
+      "start_char": 52294,
+      "end_char": 53434
+    }
+  },
+  {
+    "id": 58,
+    "text": "Section: 11.3 Strengths and reinforcement areas\n\n### 11.2 Day 7 assessment — second attempt\n\n- Completed a fresh 10-question assessment with different questions from the first Day 7 quiz.\n- **Score: 8/10 (80%).**\n- Correctly answered questions on reproducible train/test splitting, MAE calculation, choosing Logistic Regression for a binary outcome, identifying input features, interpreting negative R², calculating recall, using `predict()`, and recognising data leakage.\n- Incorrect question: interpreting a small training/test accuracy gap (85% versus 84%). The appropriate conclusion is that the model has a small train-test performance gap; those two scores alone do not prove overfitting, underfitting or test-data contamination.\n- Incorrect question: class imbalance. Accuracy alone can hide poor performance on a minority class, so precision, recall and the confusion matrix may be needed to understand class-specific performance.\n\n### 11.3 Strengths and reinforcement areas",
+    "metadata": {
+      "source": "AI.md",
+      "section": "11.3 Strengths and reinforcement areas",
+      "chunk_id": 58,
+      "start_char": 53185,
+      "end_char": 54118
+    }
+  },
+  {
+    "id": 59,
+    "text": "Section: 11.5 Next learning step\n\n### 11.3 Strengths and reinforcement areas\n\n**Strengths demonstrated:**\n- Can identify regression versus classification from the prediction target.\n- Can calculate and interpret MAE and recall in straightforward examples.\n- Understands the roles of features, target, `fit()` and `predict()`.\n- Recognises data leakage and the meaning of a negative R² score.\n\n**Reinforce next:**\n1. Interpret train-versus-test metrics carefully; a small gap is not itself evidence of a problem.\n2. Understand why accuracy can be misleading with imbalanced classes, and practise reading a confusion matrix.\n3. Continue interpreting precision and recall in terms of false positives and false negatives.\n4. Verify practical skill by running and modifying the Day 7 Scikit-learn workflow independently.\n\n### 11.4 Practical implementation evidence\n\nThe lesson included a runnable Scikit-learn workflow example. The learner's independent execution, modification and explanation of the code have not yet been confirmed. Keep this separate from the quiz score and do not mark independent implementation as verified until demonstrated.\n\n### 11.5 Next learning step",
+    "metadata": {
+      "source": "AI.md",
+      "section": "11.5 Next learning step",
+      "chunk_id": 59,
+      "start_char": 54281,
+      "end_char": 55419
+    }
+  },
+  {
+    "id": 60,
+    "text": "Section: 12.1 Topics covered\n\n### 11.5 Next learning step\n\n**Day 8 — Embeddings and vector search.** Begin the next roadmap phase by learning how text is converted into embedding vectors, how similarity search works, and why vector representations are useful for retrieval. Build from the existing understanding of token embeddings, but distinguish token embeddings inside an LLM from sentence/document embeddings used by retrieval systems. This will prepare the learner for vector databases, document ingestion, chunking and RAG in Days 8–10.\n\n---\n\n## 12. Session update — 28 November 2026 (Day 8)\n\n**Day 8 status:** Embeddings and vector search lesson completed. The learner completed the 10-question assessment and scored **10/10 (100%)**.\n\n### 12.1 Topics covered",
+    "metadata": {
+      "source": "AI.md",
+      "section": "12.1 Topics covered",
+      "chunk_id": 60,
+      "start_char": 54991,
+      "end_char": 55728
+    }
+  },
+  {
+    "id": 61,
+    "text": "Section: 12.2 Day 8 assessment\n\n- Why keyword search can miss semantically related content when wording differs.\n- Embeddings as numerical vector representations of text meaning.\n- The distinction between token embeddings used within Transformer models and sentence/document embeddings used for semantic retrieval.\n- Semantic search workflow: embed the query, compare it with stored document embeddings, rank results and retrieve the most similar documents.\n- Cosine similarity as a measure of vector direction, and how to interpret similarity scores without treating them as percentages of meaning.\n- Embedding dimensions and the shape of a batch of embeddings (for example, five sentences represented by 384-dimensional vectors produce a `(5, 384)` array).\n- Using `argsort()[::-1]` to rank similarity scores from highest to lowest.\n- The role of vector databases in storing embeddings and supporting similarity retrieval.\n- How retrieval connects to Retrieval-Augmented Generation (RAG): retrieve relevant document chunks and provide them to an LLM as context.\n- Introductory Python examples using cosine similarity and Sentence Transformers (`all-MiniLM-L6-v2`).\n\n### 12.2 Day 8 assessment",
+    "metadata": {
+      "source": "AI.md",
+      "section": "12.2 Day 8 assessment",
+      "chunk_id": 61,
+      "start_char": 56154,
+      "end_char": 57315
+    }
+  },
+  {
+    "id": 62,
+    "text": "Section: 12.4 Next learning step\n\n### 12.2 Day 8 assessment\n\n- Completed all 10 questions in one assessment.\n- **Score: 10/10 (100%).**\n- Correctly identified what embeddings represent and why differently worded but semantically related sentences can have similar embeddings.\n- Correctly distinguished token embeddings from sentence embeddings.\n- Correctly interpreted cosine similarity, identified the steps in semantic retrieval, interpreted embedding-array shape, and understood descending similarity ranking.\n- Correctly identified vector databases as a technology for large-scale embedding storage/retrieval and recognised the basic RAG retrieval-then-generation pattern.\n\n### 12.3 Progress and implementation evidence\n\nThe learner has demonstrated strong conceptual understanding of embeddings and vector search in the assessment. The lesson included runnable Sentence Transformers and semantic-search examples, but independent execution and modification of the code have not yet been confirmed. Keep conceptual assessment and practical implementation evidence separate.\n\n### 12.4 Next learning step",
+    "metadata": {
+      "source": "AI.md",
+      "section": "12.4 Next learning step",
+      "chunk_id": 62,
+      "start_char": 57200,
+      "end_char": 58271
+    }
+  },
+  {
+    "id": 63,
+    "text": "Section: 12.4 Next learning step\n\n### 12.4 Next learning step\n\n**Day 9 — Document ingestion and chunking.** Learn how to load source documents, extract text, split long content into manageable chunks, and prepare those chunks for embedding and retrieval. Cover chunk size, chunk overlap, metadata, and the trade-offs involved in chunking. This prepares the learner to build a practical RAG pipeline in Day 10.",
+    "metadata": {
+      "source": "AI.md",
+      "section": "12.4 Next learning step",
+      "chunk_id": 63,
+      "start_char": 57173,
+      "end_char": 57548
+    }
+  }
+]
